@@ -1,4 +1,7 @@
 # 5 重构
+<!-- markdownlint-disable MD033 -->
+<!-- markdownlint-disable MD045 -->
+<center><img src="imgs/fig-ch5-0.png" width="40%"/></center><br/>
 
 > 在富足的世界里，唯一变得稀缺的因素是人类的注意力。
 > <p align="right">——Kevin Kelly，《连线》杂志</p>

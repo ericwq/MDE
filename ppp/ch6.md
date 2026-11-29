@@ -1,7 +1,7 @@
 # 6 编程片段
 <!-- markdownlint-disable MD033 -->
 <!-- markdownlint-disable MD045 -->
-<center><img src="imgs/fig-ch17-0.png" width="60%"/></center><br/>
+<center><img src="imgs/fig-ch6-0.png" width="40%"/></center><br/>
 
 > 设计和编程是人类的活动；忘记这一点，一切尽失。
 > <p align="right">——Bjarne Stroustrup, 1991</p>
