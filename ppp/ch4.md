@@ -1,5 +1,6 @@
 # 4 测试
-
+<!-- markdownlint-disable MD033 -->
+<!-- markdownlint-disable MD045 -->
 <center><img src="imgs/fig-ch4-0.png" width="40%"/></center><br/>
 
 > 火是黄金的试金石；逆境，是强者的试金石。
@@ -52,7 +53,8 @@
 玩家通过告诉计算机朝哪个方向移动来移动。
 
 我为这个程序编写的第一个测试之一是 Listing 4-1中 的 `testMove`。
-这个函数创建了一个新的 `WumpusGame`，通过一条向东的通道连接房间 4 和房间 5，将玩家放在房间 4 中，发出向东移动的命令，然后断言玩家应该在房间 5 中。
+这个函数创建了一个新的 `WumpusGame`，通过一条向东的通道连接房间 4 和房间 5，将玩家放在房间 4 中，
+发出向东移动的命令，然后断言玩家应该在房间 5 中。
 
 Listing 4-1
 
@@ -227,7 +229,7 @@ public void testPayroll()
 
 下面是一个验收测试脚本的示例：
 
-```
+```txt
 AddEmp 1429 "Robert Martin" 3215.88
 Payday
 Verify Paycheck EmpId 1429 GrossPay 3215.88
@@ -332,5 +334,6 @@ Verify Paycheck EmpId 1429 GrossPay 3215.88
 
 ## 参考文献
 
+<!-- markdownlint-disable MD013 -->
 1. Mackinnon, Tim, Steve Freeman, and Philip Craig. *Endo-Testing: Unit Testing with Mock Objects*. *Extreme Programming Examined*. Addison–Wesley, 2001.
 2. Jeffries, Ron, et al., *Extreme Programming Installed*. Upper Saddle River, NJ: Addison–Wesley, 2001.

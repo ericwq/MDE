@@ -298,9 +298,11 @@ public class PrimeGenerator
 所以我把数组的名字改成了 `isCrossed`，并改变了所有布尔值的含义。
 所有测试仍然通过。
 
-我摆脱了将 `isCrossed[0]` 和 `isCrossed[1]` 设置为 `true` 的初始化，只是确保函数的任何部分都不会对小于 2 的索引使用 `isCrossed` 数组。
+我摆脱了将 `isCrossed[0]` 和 `isCrossed[1]` 设置为 `true` 的初始化，
+只是确保函数的任何部分都不会对小于 2 的索引使用 `isCrossed` 数组。
 我提取了 `crossOutMultiples` 函数的内部循环，并将其称为 `crossOutMultiplesOf`。
-我还认为 `if(isCrossed[i] == false)` 令人困惑，所以我创建了一个名为 `notCrossed` 的函数，并将 `if` 语句改为 `if (notCrossed(i))`。
+我还认为 `if(isCrossed[i] == false)` 令人困惑，所以我创建了一个名为 `notCrossed` 的函数，
+并将 `if` 语句改为 `if (notCrossed(i))`。
 所有测试仍然通过。
 
 我花了一些时间写了一个注释，试图解释为什么你只需要迭代到数组大小的平方根。
@@ -382,6 +384,7 @@ public class PrimeGenerator
 
 清单5-6
 PrimeGenerator.java，版本5（部分）
+
 ```java
 private static void putUncrossedIntegersIntoResult()
 {
@@ -635,4 +638,5 @@ public class TestGeneratePrimes extends TestCase
 
 ## 参考文献
 
+<!-- markdownlint-disable MD013 -->
 1. Fowler, Martin. *Refactoring: Improving the Design of Existing Code*. Reading, MA: Addison–Wesley, 1999.
