@@ -23,6 +23,7 @@
 如果你不是经验丰富的面向对象设计者，那么从最简单、最常见的模式开始：
 
 <!-- markdownlint-disable MD033 -->
+
 |||
 |---|---|
 |• [Abstract Factory (87)](./ch3/1.md)|• [Factory Method (107)](./ch3/3.md)<br/>|

@@ -1,6 +1,8 @@
 # 设计模式：可复用面向对象软件的基础
+
 <!-- markdownlint-disable MD033 -->
-<img src="img/cover.webp" width="40%" alt=""/><br/>
+
+<img src="img/cover.webp" width="40%" alt="《设计模式：可复用面向对象软件的基础》封面"/><br/>
 Erich Gamma, Richard Helm, Ralph Johnson, John Vlissides · 1995
 
 ## 目录
