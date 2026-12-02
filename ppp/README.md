@@ -57,6 +57,7 @@ Robert C. Martin  · 2014
 * `*斜体*` 用于照应原书的斜体强调。
 * `> 译注：……` 引用块用于译者的补充说明；冒号后不留空格。
 * 代码清单（listing）中的注释不翻译，保留英文原文。
+* 所有 `<img>` 必须写 `alt`：有图注者取图注文本；章首、部首页与附录首的装饰性漫画留空 `alt=""`。
 
 ## 复核清单
 
@@ -85,5 +86,5 @@ Robert C. Martin  · 2014
 
 * **复核**（按隐藏注释中的「复核清单」逐项对照纸书）：
   * 导言：`section1.md`、`section3.md`、`section4.md`、`section5.md`、`section6.md`
-  * 正文：`ch1.md`～`ch6.md`、`ch18.md`、`ch19.md`、`ch22.md`、`ch27.md`
+  * 正文：`ch1.md`～`ch7.md`、`ch13.md`、`ch14.md`、`ch18.md`、`ch19.md`、`ch22.md`、`ch27.md`
   * 附录：`appendix-a.md`～`appendix-d.md`
