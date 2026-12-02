@@ -1,7 +1,6 @@
 # 5 重构
 <!-- markdownlint-disable MD033 -->
-<!-- markdownlint-disable MD045 -->
-<center><img src="imgs/fig-ch5-0.png" width="40%"/></center><br/>
+<center><img src="imgs/fig-ch5-0.png" width="40%" alt=""/></center><br/>
 
 > 在富足的世界里，唯一变得稀缺的因素是人类的注意力。
 > <p align="right">——Kevin Kelly，《连线》杂志</p>
@@ -406,7 +405,7 @@ private static int numberOfUncrossedIntegers()
 
 ### 最后的重读
 
-<img src="imgs/fig-ch5-1.png" width="50%"/><br/>
+<img src="imgs/fig-ch5-1.png" width="50%" alt="漫画：女子在台灯下伏案重读"/><br/>
 
 接下来，我对整个程序做了最后一次检查，从头到尾读了一遍，就像阅读几何证明一样。
 这是一个重要的步骤。

@@ -1,7 +1,6 @@
 # 1 敏捷实践
 <!-- markdownlint-disable MD033 -->
-<!-- markdownlint-disable MD045 -->
-<center><img src="imgs/fig-ch1-0.png" width="30%"/></center><br/>
+<center><img src="imgs/fig-ch1-0.png" width="30%" alt=""/></center><br/>
 
 > 教堂尖顶上的风向标，虽然是铁制的，但如果它不懂得向每一阵风转动的崇高艺术，很快就会被暴风折断。
 > <p align="right">——Heinrich Heine</p>

@@ -1,7 +1,6 @@
 # 7 什么是敏捷设计？
 <!-- markdownlint-disable MD033 -->
-<!-- markdownlint-disable MD045 -->
-<center><img src="imgs/fig-ch7-0.png" width="40%"/></center><br/>
+<center><img src="imgs/fig-ch7-0.png" width="40%" alt=""/></center><br/>
 
 > “在回顾了我所理解的软件开发生命周期后，我得出的结论是，唯一似乎真正满足工程设计标准的软件文档是源代码清单。”
 > <p align="right">——Jack Reeves</p>
@@ -178,7 +177,7 @@ Lilly 是第一个对 arvadent 进行 fravle 操作的人，
 使用结构化设计，你得到了 Fig 7-1 中的结构图。
 
 <a id="example-ch7-1"></a><br/>
-<img src="imgs/fig-ch7-1.png" width="60%"/><br/>
+<img src="imgs/fig-ch7-1.png" width="60%" alt="Fig 7-1 复制程序结构图"/><br/>
 *Fig 7-1 复制程序结构图*
 
 应用程序中有三个模块或子程序。

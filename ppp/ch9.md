@@ -1,7 +1,6 @@
 # 9 OCP：开闭原则
 <!-- markdownlint-disable MD033 -->
-<!-- markdownlint-disable MD045 -->
-<center><img src="imgs/fig-ch9-0.png" width="40%"/></center><br/>
+<center><img src="imgs/fig-ch9-0.png" width="40%" alt=""/></center><br/>
 
 > *荷兰门*——（名词）一种在水平方向上一分为二的门，因此任一部分都可以打开或关闭。
 > <p align="right">——《美国传统英语词典》第四版：2000年。</p>
@@ -60,7 +59,7 @@ Fig 9-1 显示了一个不符合 OCP 的简单设计。
 `Client` 类使用 `Server` 类。
 如果我们希望一个 `Client` 对象使用一个不同的服务器对象，那么 `Client` 类必须被更改以命名新的服务器类。
 
-<img src="imgs/fig-ch9-1.png" width="40%"/><br/>
+<img src="imgs/fig-ch9-1.png" width="40%" alt="Fig 9-1 Client 不是开闭的"/><br/>
 *Fig 9-1 Client 不是开闭的*
 
 Fig 9-2 显示了相应的符合 OCP 的设计。
@@ -73,7 +72,7 @@ Fig 9-2 显示了相应的符合 OCP 的设计。
 `ClientInterface` 的子类型可以以任何他们选择的方式来实现该接口。
 因此，通过创建 `ClientInterface` 的新子类型，`Client` 中指定的行为可以被扩展和修改。
 
-<img src="imgs/fig-ch9-2.png" width="40%"/><br/>
+<img src="imgs/fig-ch9-2.png" width="40%" alt="Fig 9-2 STRATEGY 模式：Client 是开闭的"/><br/>
 *Fig 9-2 STRATEGY 模式：Client 是开闭的*
 
 <ins>你可能想知道为什么我给 `ClientInterface` 起了这样的名字。
@@ -89,7 +88,7 @@ Fig 9-3 显示了另一种结构。
 这些函数在 `Policy` 的子类型中实现。
 因此，通过创建 `Policy` 类的新派生类，`Policy` 中指定的行为可以被扩展或修改。
 
-<img src="imgs/fig-ch9-3.png" width="20%"/><br/>
+<img src="imgs/fig-ch9-3.png" width="20%" alt="Fig 9-3 Template Method 模式：基类是开闭的"/><br/>
 *Fig 9-3 Template Method 模式：基类是开闭的*
 
 <ins>这两种模式是满足 OCP 的最常见方式。
@@ -213,7 +212,7 @@ void DrawAllShapes(ShapePointer list[], int n)
 它是 *不可移动的* ，因为任何试图在另一个程序中复用 `DrawAllShapes` 的人都被迫带上 `Square` 和 `Circle`，即使那个新程序不需要它们。
 因此，Listing 9-1 展示了许多糟糕设计的坏味。
 
-<img src="imgs/fig-ch9-4.png" width="30%"/><br/>
+<img src="imgs/fig-ch9-4.png" width="30%" alt="漫画：一栋修补得歪斜破败的房子"/><br/>
 
 ### 符合 OCP
 
@@ -305,7 +304,7 @@ void DrawAllShapes(vector<Shape*>& list)
 一般来说，无论一个模块多么 “封闭”，总会有某种变化是它没有对其封闭的。
 *没有一种模型对所有上下文都是自然的！*</ins>
 
-<img src="imgs/fig-ch9-5.png" width="30%"/><br/>
+<img src="imgs/fig-ch9-5.png" width="30%" alt="漫画：女子在厨房里打量一个网格状物件"/><br/>
 
 <ins>由于封闭不可能是完全的，它必须是 *战略性的* 。
 也就是说，设计者必须选择他的设计要对哪种变化封闭。

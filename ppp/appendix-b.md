@@ -1,7 +1,6 @@
 # 附录 B UML 记法 II：STATMUX
 <!-- markdownlint-disable MD033 -->
-<!-- markdownlint-disable MD045 -->
-<center><img src="imgs/fig-appB-0.png" width="40%"/></center><br/>
+<center><img src="imgs/fig-appB-0.png" width="40%" alt=""/></center><br/>
 
 本章我们继续对 UML 记法的探索，这次聚焦于它一些更偏细节的方面。
 作为这次探索的上下文，我们将研究一个统计多路复用器（statistical multiplexor）的问题。
@@ -18,7 +17,7 @@ Fig B-1 展示了 20 世纪 80 年代这类设备的一个典型应用。
 我们有一条租用的 56K 线路连接这两个地点。
 统计多路复用器在两个地点之间创建出 16 个虚拟串行通道。
 
-<img src="imgs/fig-appB-1.png" width="55%"/><br/>
+<img src="imgs/fig-appB-1.png" width="55%" alt="Fig B-1 典型的统计多路复用器应用"/><br/>
 *Fig B-1 典型的统计多路复用器应用*
 
 显然，如果全部 16 个通道同时运行，它们将分摊这 56K 的吞吐量，从而每个设备的有效比特率略低于每秒 3500 比特。
@@ -37,7 +36,7 @@ Fig B-2 是一张方块图¹，展示了软件在 statmux 中的位置。
 
 ¹ 方块图是 Kent Beck 的 GML（galactic modeling language，星系建模语言）的一种形式。GML 图由直线、矩形、圆、椭圆，以及任何其他为把意思表达清楚所必需的形状组成。
 
-<img src="imgs/fig-appB-2.png" width="55%"/><br/>
+<img src="imgs/fig-appB-2.png" width="55%" alt="Fig B-2 Statmux 系统方块图"/><br/>
 *Fig B-2 Statmux 系统方块图*
 
 每个串口向主处理器产生两个中断——一个在它准备好发送字符时，一个在字符已被接收时。
@@ -78,7 +77,7 @@ Fig B-2 是一张方块图¹，展示了软件在 statmux 中的位置。
 Fig B-3 呈现了一张类图，展示输入 ISR 及其环形缓冲区的结构。
 我们发明了几个新的构造型和性质，用来描述中断服务例程所涉及的相当独特的问题。
 
-<img src="imgs/fig-appB-3.png" width="55%"/><br/>
+<img src="imgs/fig-appB-3.png" width="55%" alt="Fig B-3 输入服务中断例程"/><br/>
 *Fig B-3 输入服务中断例程*
 
 首先我们有 `InputISR` 类。
@@ -115,7 +114,7 @@ Fig B-3 呈现了一张类图，展示输入 ISR 及其环形缓冲区的结构�
 > 当构造型出现在类的列表分区中时，它们具有特殊含义。
 > 出现在某个构造型之下的那些元素，都符合那个构造型。
 >
-> <img src="imgs/fig-appB-side1.png" width="30%"/><br/>
+> <img src="imgs/fig-appB-side1.png" width="30%" alt="构造型作用于其下方元素的示例"/><br/>
 >
 > 在这个例子中，函数 `f1()` 没有显式构造型。
 > 不过，函数 `f2()` 和 `f3()` 都符合 «mystereotype» 构造型。
@@ -130,7 +129,7 @@ Fig B-3 呈现了一张类图，展示输入 ISR 及其环形缓冲区的结构�
 环形缓冲区可以用 Fig B-4 所示的“简单”状态机来描述。
 这个状态机展示了在 `ISRRingBuffer` 类的对象上调用 `Get()` 和 `Put()` 方法时会发生什么。
 
-<img src="imgs/fig-appB-4.png" width="60%"/><br/>
+<img src="imgs/fig-appB-4.png" width="60%" alt="Fig B-4 环形缓冲区状态图"/><br/>
 *Fig B-4 环形缓冲区状态图*
 
 这张图展示了环形缓冲区可能处于的三个状态。
@@ -156,7 +155,7 @@ Gettable 超状态代表那些 `Get()` 函数在其中运作而不会下溢的�
 > 在 UML 中，状态用一个圆角矩形表示。
 > 这个矩形可以有两个分区。
 >
-> <img src="imgs/fig-appB-side2.png" width="55%"/><br/>
+> <img src="imgs/fig-appB-side2.png" width="55%" alt="类图标中的两个分区的记法"/><br/>
 >
 > 顶部那个分区只是给状态命名。
 > 如果没有规定名字，那么这个状态是匿名的。
@@ -190,7 +189,7 @@ Gettable 超状态代表那些 `Get()` 函数在其中运作而不会下溢的�
 > 转移是连接一个状态到另一个状态的箭头。
 > 转移上标注着触发它的那个事件的名字。
 >
-> <img src="imgs/fig-appB-side3.png" width="45%"/><br/>
+> <img src="imgs/fig-appB-side3.png" width="45%" alt="转移上标注触发事件的名字"/><br/>
 >
 > 这里我们看到由一条转移连接的两个状态。
 > 如果机器处于 state1 且该事件发生，这条转移就会被“触发”。
@@ -208,7 +207,7 @@ Gettable 超状态代表那些 `Get()` 函数在其中运作而不会下溢的�
 >
 > 当一个状态图标完全包围了另一个或另一些状态图标时，被包围的状态被称为包围它的超状态的**子状态**。
 >
-> <img src="imgs/fig-appB-side4.png" width="55%"/><br/>
+> <img src="imgs/fig-appB-side4.png" width="55%" alt="超状态与其子状态的记法"/><br/>
 >
 > 在上图中，状态 B 和 C 是超状态 S 的子状态。
 > 状态机从状态 A 开始，如初始伪状态所示。
@@ -268,7 +267,7 @@ Fig B-5 展示了输出 ISR 的结构。
 不过，注意从 `ISRRingBuffer` 到 `OutputISR` 的 «calls» 依赖。
 这表明 `ISRRingBuffer` 对象可以让 `OutputISR` 执行，就像收到了一次中断一样。
 
-<img src="imgs/fig-appB-5.png" width="55%"/><br/>
+<img src="imgs/fig-appB-5.png" width="55%" alt="Fig B-5 输出中断服务例程"/><br/>
 *Fig B-5 输出中断服务例程*
 
 Fig B-6 展示了对输出环形缓冲区的有限状态机所做的必要修改。
@@ -280,7 +279,7 @@ Fig B-6 展示了对输出环形缓冲区的有限状态机所做的必要修改
 
 ⁴ 产生这种人为中断的机制强烈依赖于平台。在某些机器上，可以像调用函数那样直接调用 ISR。另一些机器则需要更繁复的协议来人为触发 ISR。
 
-<img src="imgs/fig-appB-6.png" width="60%"/><br/>
+<img src="imgs/fig-appB-6.png" width="60%" alt="Fig B-6 输出服务中断状态机"/><br/>
 *Fig B-6 输出服务中断状态机*
 
 ## 通信协议
@@ -307,7 +306,7 @@ Tanenbaum, Prentice Hall, 1988，第 4.4 节。
 “接收线程”用来接收、校验和处理数据包。
 我们逐一考察。
 
-<img src="imgs/fig-appB-7.png" width="70%"/><br/>
+<img src="imgs/fig-appB-7.png" width="70%" alt="Fig B-7 通信协议活动图"/><br/>
 *Fig B-7 通信协议活动图*
 
 **发送线程。**
@@ -399,7 +398,7 @@ E 是我们正期待、并即将被处理的那个数据包的序号；它将始
 >
 > **动作状态**
 >
-> <img src="imgs/fig-appB-side5.png" width="30%"/><br/>
+> <img src="imgs/fig-appB-side5.png" width="30%" alt="动作状态的记法"/><br/>
 >
 > 动作状态画成一个上下平齐、两侧圆润的矩形。
 > 这个图标与常规状态图标不同：它的角是尖的，而常规状态图标的角是圆润的。（见第 493 页“状态与内部转移”。）
@@ -412,7 +411,7 @@ E 是我们正期待、并即将被处理的那个数据包的序号；它将始
 >
 > **判定**
 >
-> <img src="imgs/fig-appB-side6.png" width="45%"/><br/>
+> <img src="imgs/fig-appB-side6.png" width="45%" alt="判定的记法"/><br/>
 >
 > 动作状态可以有多条带监护条件的出去转移这一事实，意味着它可以充当判定步骤。
 > 不过，明确地标出判定往往更好，为此菱形图标是传统做法。
@@ -424,7 +423,7 @@ E 是我们正期待、并即将被处理的那个数据包的序号；它将始
 >
 > **复杂转移**
 >
-> <img src="imgs/fig-appB-side7.png" width="45%"/><br/>
+> <img src="imgs/fig-appB-side7.png" width="45%" alt="复杂转移的记法"/><br/>
 >
 > 复杂转移展示多条控制线程的分叉与汇合。
 > 它们用那条叫做**异步棒（asynchronization bar）**的深色粗棒表示。
@@ -447,7 +446,7 @@ E 是我们正期待、并即将被处理的那个数据包的序号；它将始
 > 作为记法上的一种便利，一条真正的转移或一个动作状态可以被用作异步棒的源。（见 Fig B-7。）
 > 在这种情况下，假定该转移实际上终止在一个真正的无名状态上，而这个状态是粗棒的一个源状态。
 >
-> <img src="imgs/fig-appB-side8.png" width="50%"/><br/>
+> <img src="imgs/fig-appB-side8.png" width="50%" alt="转移终止在无名状态上的记法"/><br/>
 
 **通信协议软件的结构。**
 这三条控制线程共享同一批变量。
@@ -478,7 +477,7 @@ Fig B-8 展示了一张**对象图**（见第 501 页“对象图”），描绘
 
 ⁸ 还有若干其他方式可以做到这一点。我们可以使用 Java 的内部类。
 
-<img src="imgs/fig-appB-8.png" width="70%"/><br/>
+<img src="imgs/fig-appB-8.png" width="70%" alt="Fig B-8 对象图：协议对象刚被初始化之后"/><br/>
 *Fig B-8 对象图：协议对象刚被初始化之后*
 
 > **对象图**
@@ -489,7 +488,7 @@ Fig B-8 展示了一张**对象图**（见第 501 页“对象图”），描绘
 > 第二，类图展示源代码层面的关系与依赖，而对象图只展示在对象图所定义的那个瞬间存在的运行时刻关系与依赖。
 > 于是，对象图展示了当系统处于某个特定状态时存在的对象与链接。
 >
-> <img src="imgs/fig-appB-side13.png" width="60%"/><br/>
+> <img src="imgs/fig-appB-side13.png" width="60%" alt="对象图的记法"/><br/>
 >
 > 上图中我们看到一张类图和一张对象图，它们表示由类图中的类与关系派生出的对象与链接的一种可能状态。
 > 注意，对象的画法与序列图中的画法相同。
@@ -513,7 +512,7 @@ Fig B-8 展示了一张**对象图**（见第 501 页“对象图”），描绘
 > 主动对象不过是执行线程在其中发源的那个对象。
 > 它同时也是提供线程管理接口（如 `Terminate`、`Suspend` 和 `ChangePriority`）的那个对象。
 >
-> <img src="imgs/fig-appB-side14.png" width="30%"/><br/>
+> <img src="imgs/fig-appB-side14.png" width="30%" alt="同时提供线程管理接口的对象"/><br/>
 >
 > 主动对象画成普通对象的样子，但带粗轮廓。
 > 如果主动对象还拥有在其线程控制下执行的其他对象，你可以把这些对象画在主动对象的边界之内。
@@ -522,7 +521,7 @@ Fig B-8 展示了一张**对象图**（见第 501 页“对象图”），描绘
 >
 > 接口可以展示为带 «interface» 构造型的类，也可以用一种特殊的**棒棒糖（lollipop）**图标展示。
 >
-> <img src="imgs/fig-appB-side9.png" width="75%"/><br/>
+> <img src="imgs/fig-appB-side9.png" width="75%" alt="用棒棒糖图标表示接口"/><br/>
 >
 > 这个框里的两张图解释完全相同。
 > `Client` 类的实例使用 `Server` 接口。
@@ -530,13 +529,13 @@ Fig B-8 展示了一张**对象图**（见第 501 页“对象图”），描绘
 >
 > 连接到棒棒糖的两条关系中的任何一条都可以省略，如下图所示：
 >
-> <img src="imgs/fig-appB-side10.png" width="45%"/><br/>
+> <img src="imgs/fig-appB-side10.png" width="45%" alt="省略棒棒糖一侧关联的写法"/><br/>
 
 **初始化过程。**
 用于初始化 `CommunicationsProtocol` 对象的各个处理步骤展示在 Fig B-9 中。
 这是一张**协作图（collaboration diagram）**。（见第 504 页“协作图”。）
 
-<img src="imgs/fig-appB-9.png" width="70%"/><br/>
+<img src="imgs/fig-appB-9.png" width="70%" alt="Fig B-9 协作图：初始化 CommunicationsProtocol 对象"/><br/>
 *Fig B-9 协作图：初始化 CommunicationsProtocol 对象*
 
 初始化过程从 1 号消息开始。
@@ -557,7 +556,7 @@ Fig B-8 展示了一张**对象图**（见第 501 页“对象图”），描绘
 > 对象之间发送的消息被展示出来，连同它们的参数和回返值。
 > 每条消息都标注一个序号，以显示它相对于其他消息的次序。
 >
-> <img src="imgs/fig-appB-side11.png" width="55%"/><br/>
+> <img src="imgs/fig-appB-side11.png" width="55%" alt="消息序号及其次序的记法"/><br/>
 >
 > 消息画成放在两个对象之间链接附近的小箭头。
 > 箭头指向接收该消息的对象。
@@ -586,7 +585,7 @@ Fig B-8 展示了一张**对象图**（见第 501 页“对象图”），描绘
 >
 > 在这个情形中，“message” 的回返值将存放在一个名为 “c” 的变量中。
 >
-> <img src="imgs/fig-appB-side12.png" width="15%"/><br/>
+> <img src="imgs/fig-appB-side12.png" width="15%" alt="消息回返值存入变量 c 的记法"/><br/>
 >
 > 使用实心箭头的消息（如左侧所示）表示一次**同步**函数调用。
 > 在它的过程所调用的所有其他同步消息返回之前，它不会返回。
@@ -613,14 +612,14 @@ Fig B-8 展示了一张**对象图**（见第 501 页“对象图”），描绘
 远程发送方要么发出一个显式 ACK，要么在下一个数据包上捎带一个 ACK。
 本地接收方收到这个 ACK 并撤销超时。
 
-<img src="imgs/fig-appB-10.png" width="65%"/><br/>
+<img src="imgs/fig-appB-10.png" width="65%" alt="Fig B-10 数据包被确认：正常情形"/><br/>
 *Fig B-10 数据包被确认：正常情形*
 
 有时 ACK 没能返回。
 在这种情况下超时到期，数据包被重传。
 Fig B-11 展示了会发生什么。
 
-<img src="imgs/fig-appB-11.png" width="65%"/><br/>
+<img src="imgs/fig-appB-11.png" width="65%" alt="Fig B-11 确认丢失：重传"/><br/>
 *Fig B-11 确认丢失：重传*
 
 在这两个极端之间存在一个竞争条件。
@@ -636,7 +635,7 @@ S 号数据包被完整地发出并收到了。
 Fig B-7 的逻辑正确地处理了这场竞争。
 远程接收方会意识到 S 号数据包的第二次到达是一个重复包，并将其丢弃。
 
-<img src="imgs/fig-appB-12.png" width="65%"/><br/>
+<img src="imgs/fig-appB-12.png" width="65%" alt="Fig B-12 ACK ／ 重传的竞争条件"/><br/>
 *Fig B-12 ACK ／ 重传的竞争条件*
 
 > **消息序列图**

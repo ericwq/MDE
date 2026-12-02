@@ -223,7 +223,7 @@ XP 的规则是不允许团队加班。
 
 ### 规划游戏
 
-<img src="imgs/fig-ch2-1.png" width="30%" alt=""/><br/>
+<img src="imgs/fig-ch2-1.png" width="30%" alt="漫画：两人在对弈“规划游戏”"/><br/>
 
 下一章 “规划” 将详细讨论 XP 规划游戏，我在此简要描述。
 

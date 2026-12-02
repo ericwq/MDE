@@ -1,7 +1,6 @@
 # 第 3 部分 薪资案例研究
 <!-- markdownlint-disable MD033 -->
-<!-- markdownlint-disable MD045 -->
-<center><img src="imgs/fig-section3-0.png" width="40%"/></center><br/>
+<center><img src="imgs/fig-section3-0.png" width="40%" alt=""/></center><br/>
 
 我们的第一个主要案例研究时间到了。
 我们已经学习了实践和原则，讨论了设计的本质，也谈到了测试和规划。

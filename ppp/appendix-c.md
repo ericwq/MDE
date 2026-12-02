@@ -1,6 +1,6 @@
 # 附录 C 两家公司的讽刺剧
 
-<center><img src="imgs/fig-appC-0.png" width="40%"/></center><br/>
+<center><img src="imgs/fig-appC-0.png" width="40%" alt=""/></center><br/>
 
 > “我真想加入一个俱乐部，然后拿它敲你的脑袋！”
 > <p align="right">——Rufus T. Firefly</p>

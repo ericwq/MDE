@@ -128,7 +128,7 @@ UML 是一种单一的记法，但它有广泛的适用性。
 该清单包括课程的名称、时间、地点和费用。
 清单还将显示该课程允许的学员人数，以及该课程当前是否已售罄。
 
-<img src="imgs/fig-appA-uc1.png" width="30%" alt=""/><br/>
+<img src="imgs/fig-appA-uc1.png" width="30%" alt="用例图：参与者 Enroller 与用例“查看课程菜单”"/><br/>
 
 **用例记法。**
 上图展示了一个用例图中参与者和用例的样子。
@@ -147,8 +147,7 @@ UML 是一种单一的记法，但它有广泛的适用性。
 学员和报名专员收到确认报名的电子邮件。
 报名人看到报名的确认信息，并被要求打印该确认、签名，并传真到指定的传真号码。
 
-<!-- markdownlint-disable MD045 -->
-<img src="imgs/fig-appA-uc2.png" width="35%"/><br/>
+<img src="imgs/fig-appA-uc2.png" width="35%" alt="用例图：“报名课程”的扩展点，及其与“查看课程菜单”的 «include» 关系"/><br/>
 
 **扩展与使用用例。**
 用例 #2 有一个扩展点。
@@ -198,8 +197,8 @@ UML 是一种单一的记法，但它有广泛的适用性。
 报名专员选定一门课程，并输入一条消息的正文。
 系统把该消息发送到该班当前已报名全体学员的电子邮件地址。
 
-<img src="imgs/fig-appA-uc3.png" width="30%"/><br/>
-<img src="imgs/fig-appA-uc4.png" width="30%"/><br/>
+<img src="imgs/fig-appA-uc3.png" width="30%" alt="用例图：“报名课程”被“支票/采购单/信用卡支付”三个用例 «extend»"/><br/>
+<img src="imgs/fig-appA-uc4.png" width="30%" alt="用例图：报名专员与学员参与“向学员发送电子邮件消息”用例"/><br/>
 
 **用例 #4：设置出勤。**
 报名专员选定一个班级和一名当前已报名该班的学员。
@@ -225,7 +224,7 @@ UML 是一种单一的记法，但它有广泛的适用性。
 报名专员指示系统应选出所有未付款学员。
 系统选出所有被标记为出勤、且付款状态表明尚未收到付款的学员。
 
-<img src="imgs/fig-appA-uc5.png" width="35%"/><br/>
+<img src="imgs/fig-appA-uc5.png" width="35%" alt="用例图：“设置出勤”与“获取学员状态”，后者被两个用例 «extend»"/><br/>
 
 **用例回顾。**
 我们在这里创建的用例，描述了用户期望系统如何行事。
@@ -241,7 +240,7 @@ UML 是一种单一的记法，但它有广泛的适用性。
 这张图把系统中的所有用例都放在一个表示系统边界的矩形里。
 参与者被置于系统之外，并通过显示数据流动方向的关联连接到用例上。
 
-<img src="imgs/fig-appA-1.png" width="55%"/><br/>
+<img src="imgs/fig-appA-1.png" width="55%" alt="Fig A-1 系统边界图"/><br/>
 *Fig A-1 系统边界图*
 
 **我们用这些图做什么？**
@@ -291,7 +290,7 @@ UML 是一种单一的记法，但它有广泛的适用性。
 我们在领域模型中（见 Fig A-2）通过描绘两个表示领域中抽象的实体来展示它：`CourseCatalog` 实体和 `Course` 实体。
 `CourseCatalog` 实体提供许多 `Course` 实体。
 
-<img src="imgs/fig-appA-2.png" width="50%"/><br/>
+<img src="imgs/fig-appA-2.png" width="50%" alt="Fig A-2 课程目录实体的领域模型"/><br/>
 *Fig A-2 课程目录实体的领域模型*
 
 **领域模型的记法。**
@@ -316,7 +315,7 @@ Fig A-2 中使用的记法，把这两个领域抽象描绘成带 «type» 构�
 > 构造型出现在名字上方，用角引号（法文引号 «»）括起来。
 > 性质出现在名字下方偏右，用花括号括起来。（见下图。）
 >
-> <img src="imgs/fig-appA-side1.png" width="45%"/><br/>
+> <img src="imgs/fig-appA-side1.png" width="45%" alt="UML 名字分区中构造型与性质的记法示例"/><br/>
 >
 > 构造型是指代被表示的 UML 类“种类”的名字。
 > 在 UML 中，类不过是一个可以有属性和操作的具名实体。
@@ -354,7 +353,7 @@ Fig A-2 中使用的记法，把这两个领域抽象描绘成带 «type» 构�
 因此，为进一步加强这些图之间的差异，从现在起我们将用云朵图标来表示 «type» 类。
 这使 Fig A-2 中课程目录实体的领域模型变成 Fig A-3 的样子。
 
-<img src="imgs/fig-appA-3.png" width="55%"/><br/>
+<img src="imgs/fig-appA-3.png" width="55%" alt="Fig A-3 使用云朵图标的课程目录领域模型"/><br/>
 *Fig A-3 使用云朵图标的课程目录领域模型*
 
 **补全领域模型。**
@@ -368,7 +367,7 @@ Fig A-2 中使用的记法，把这两个领域抽象描绘成带 «type» 构�
 我们把第二个叫 `Session`（班次）。
 它表示某一门课程的日期、地点或讲师。（见 Fig A-4。）
 
-<img src="imgs/fig-appA-4.png" width="55%"/><br/>
+<img src="imgs/fig-appA-4.png" width="55%" alt="Fig A-4 课程与班次"/><br/>
 *Fig A-4 课程与班次*
 
 **记法。**
@@ -449,7 +448,7 @@ Fig A-4 中的所有关联都有名字，尽管这并不是一条规则。
 将有多少个 Web 页面，它们将调用哪些 CGI 程序？
 Fig A-5 展示了我们可以如何着手规定这一点。
 
-<img src="imgs/fig-appA-5.png" width="50%"/><br/>
+<img src="imgs/fig-appA-5.png" width="50%" alt="Fig A-5 班次菜单的架构"/><br/>
 *Fig A-5 班次菜单的架构*
 
 **记法。**
@@ -470,7 +469,7 @@ Fig A-6 展示了用例 #2“报名某门课程”所涉及的组件。
 Web 页面画成其中带一个 ‘W’ 的页面。
 CGI 程序画成其中写有 “CGI” 的圆圈。
 
-<img src="imgs/fig-appA-6.png" width="55%"/><br/>
+<img src="imgs/fig-appA-6.png" width="55%" alt="Fig A-6 报名相关组件"/><br/>
 *Fig A-6 报名相关组件*
 
 **组件流。**
@@ -510,7 +509,7 @@ Fig A-7 展示了由此得到的组件图。
 但记住它们是依赖关系，不是数据流。
 CGI 程序知道（依赖）HTML 模板。
 
-<img src="imgs/fig-appA-7.png" width="60%"/><br/>
+<img src="imgs/fig-appA-7.png" width="60%" alt="Fig A-7 把 HTML 模板加入报名组件图"/><br/>
 *Fig A-7 把 HTML 模板加入报名组件图*
 
 **规格与实例的二分。**
@@ -554,7 +553,7 @@ Fig A-8 展示了我们可以如何设计 `HTMLTemplate` 类。
 它还有若干方法，允许为具名的插入点插入替换字符串。
 `HTMLTemplate` 的实例将包含一个映射，把插入点名字关联到替换字符串。
 
-<img src="imgs/fig-appA-8.png" width="50%"/><br/>
+<img src="imgs/fig-appA-8.png" width="50%" alt="Fig A-8 HTMLTemplate 的设计"/><br/>
 *Fig A-8 HTMLTemplate 的设计*
 
 **记法。**
@@ -590,7 +589,7 @@ Fig A-8 中连接两个类的关联上的箭头表明：`HTMLTemplate` 知道 `m
 >
 > 关联（Association）
 >
-> <img src="imgs/fig-appA-side2.png" width="55%"/><br/>
+> <img src="imgs/fig-appA-side2.png" width="55%" alt="关联的记法示例"/><br/>
 >
 > 关联的**可导航性**可以通过给关联加箭头来限制。
 > 当箭头存在时，关联只能沿着箭头方向导航。
@@ -598,7 +597,7 @@ Fig A-8 中连接两个类的关联上的箭头表明：`HTMLTemplate` 知道 `m
 >
 > 可导航关联（Navigable Association）
 >
-> <img src="imgs/fig-appA-side3.png" width="55%"/><br/>
+> <img src="imgs/fig-appA-side3.png" width="55%" alt="可导航关联的记法示例"/><br/>
 >
 > **聚合（aggregation）**是关联的一种特殊形式。
 > 它在聚合类一端用白色菱形表示。
@@ -608,7 +607,7 @@ Fig A-8 中连接两个类的关联上的箭头表明：`HTMLTemplate` 知道 `m
 >
 > 聚合（Aggregation）
 >
-> <img src="imgs/fig-appA-side4.png" width="55%"/><br/>
+> <img src="imgs/fig-appA-side4.png" width="55%" alt="聚合的记法示例"/><br/>
 >
 > **组合（composition）**是聚合的一种特殊形式。
 > 它用黑色菱形表示。
@@ -619,7 +618,7 @@ Fig A-8 中连接两个类的关联上的箭头表明：`HTMLTemplate` 知道 `m
 >
 > 组合（Composition）
 >
-> <img src="imgs/fig-appA-side5.png" width="55%"/><br/>
+> <img src="imgs/fig-appA-side5.png" width="55%" alt="组合的记法示例"/><br/>
 >
 > ᵃ 有一个例外。不允许对象之间存在自反的或循环的聚合关系。也就是说，实例不能参与一个聚合环。如果没有这条规则，环中的所有实例都会成为自身的一部分。也就是说，一个部分可以包含它的整体。
 > 注意，这条规则并不阻止类参与聚合环；它只是限制它们的实例。
@@ -640,7 +639,7 @@ DIL 依赖应用，DIL 依赖数据库。
 它也允许我们更换应用而不更换数据库。
 我们可以完全替换掉数据库的格式或引擎，而不影响应用。
 
-<img src="imgs/fig-appA-9.png" width="50%"/><br/>
+<img src="imgs/fig-appA-9.png" width="50%" alt="Fig A-9 数据库接口层的依赖特征"/><br/>
 *Fig A-9 数据库接口层的依赖特征*
 
 **记法。**
@@ -658,13 +657,13 @@ Fig A-9 中的包包含类、HTML 文件、CGI 主程序文件等软件组件。
 > 包画成一个大矩形，在大矩形左上方带一个小矩形的“标签”。
 > 通常，包的名字放在大矩形中。
 >
-> <img src="imgs/fig-appA-side8.png" width="30%"/><br/>
+> <img src="imgs/fig-appA-side8.png" width="30%" alt="包图标：包名放在上方的小矩形中"/><br/>
 >
 > 包也可以画成把包名放在“标签”里、把包的内容放在大矩形里。
 > 内容可以是类、文件或其他包。
 > 每个都可以加上（`-`、`+`、`#`）封装图标作前缀，表示它们在包内是私有、公有还是受保护的。
 >
-> <img src="imgs/fig-appA-side9.png" width="30%"/><br/>
+> <img src="imgs/fig-appA-side9.png" width="30%" alt="包内元素的封装图标前缀（-、+、#）"/><br/>
 >
 > 包可以用两种不同关系之一连接。
 > 虚线箭头叫做**导入依赖（import dependency）**。
@@ -678,7 +677,7 @@ Fig A-9 中的包包含类、HTML 文件、CGI 主程序文件等软件组件。
 > 空心三角箭头接触一般包或抽象包，关系的另一端接触实作包。
 > 实作包对抽象包的任何公有或受保护元素都具有可见性。
 >
-> <img src="imgs/fig-appA-side6.png" width="60%"/><br/>
+> <img src="imgs/fig-appA-side6.png" width="60%" alt="实作包对抽象包的可见性示例"/><br/>
 >
 > 包的构造型有若干已定义的种类。
 > 缺省的是 «package»，表示一个不带任何特殊约束的容器。
@@ -693,7 +692,7 @@ Fig A-9 中的包包含类、HTML 文件、CGI 主程序文件等软件组件。
 > 这些操作必须由包内的用例或协作来支撑。
 > 子系统表示系统或应用的一种行为划分。
 >
-> <img src="imgs/fig-appA-side7.png" width="55%"/><br/>
+> <img src="imgs/fig-appA-side7.png" width="55%" alt="子系统的记法示例"/><br/>
 >
 > 这两类包彼此正交。
 > 那种增强可开发性和可发布性的划分，几乎从不与基于行为的划分相似。
@@ -708,7 +707,7 @@ Fig A-9 中的包包含类、HTML 文件、CGI 主程序文件等软件组件。
 它们将被培训应用包内的其他类用来访问数据库中的数据。
 注意，Fig A-10 中依赖的方向，与 Fig A-9 中各包之间导入关系的方向相对应。
 
-<img src="imgs/fig-appA-10.png" width="70%"/><br/>
+<img src="imgs/fig-appA-10.png" width="70%" alt="Fig A-10 培训应用包中的数据库接口类"/><br/>
 *Fig A-10 培训应用包中的数据库接口类*
 
 **记法。**
@@ -743,7 +742,7 @@ Fig A-9 中各包之间的导入关系，在 Fig A-10 中通过双冒号的使�
 此外，程序将使用 `SessionSchedule` 接口，访问数据库中的 `Session` 和 `Course` 实例，以取得它们的名称、时间、地点和费用。
 Fig A-11 展示了一张描述这个过程的序列图。
 
-<img src="imgs/fig-appA-11.png" width="70%"/><br/>
+<img src="imgs/fig-appA-11.png" width="70%" alt="Fig A-11 SessionMenuGenerator 序列图"/><br/>
 *Fig A-11 SessionMenuGenerator 序列图*
 
 `SessionMenuGenerator` 对象由 `main` 创建，并控制整个应用。
@@ -816,7 +815,7 @@ Fig A-11 所示的动态模型，隐含了 Fig A-12 所示的静态模型。
 这是因为图中所示的类都没有持有指向其他类的实例变量。
 所有这些关系都是瞬态的，即它们都不会长过 Fig A-11 中 `SessionMenuGenerator` 生命线上那个激活矩形的执行期。
 
-<img src="imgs/fig-appA-12.png" width="60%"/><br/>
+<img src="imgs/fig-appA-12.png" width="60%" alt="Fig A-12 班次菜单生成器应用的静态模型"/><br/>
 *Fig A-12 班次菜单生成器应用的静态模型*
 
 `SessionMenuGenerator` 与 `SessionSchedule` 之间的关系值得特别一提。
@@ -873,7 +872,7 @@ Fig A-13 展示了我们如何用带 «function» 构造型的组件来表示自
 该图还演示了用性质来显示这些函数实现在哪些文件中。
 注意 `CreateCGI` 函数被标注了性质 `{file=sessionMenuGenerator.cc}`。
 
-<img src="imgs/fig-appA-13.png" width="60%"/><br/>
+<img src="imgs/fig-appA-13.png" width="60%" alt="Fig A-13 CGI 程序的架构"/><br/>
 *Fig A-13 CGI 程序的架构*
 
 ## 小结

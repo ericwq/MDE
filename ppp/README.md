@@ -1,6 +1,6 @@
 # 敏捷软件开发：原则、模式与实践
 <!-- markdownlint-disable MD033 -->
-<img src="imgs/cover.jpg" width="40%" alt=""/><br/>
+<img src="imgs/cover.jpg" width="40%" alt="《敏捷软件开发：原则、模式与实践》封面"/><br/>
 Robert C. Martin  · 2014
 <!-- markdownlint-disable MD033 -->
 
