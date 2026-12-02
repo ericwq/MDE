@@ -146,4 +146,5 @@
 
 ## 本体
 
+- [飞机设计与取证中的数字化转型：面向法规指导材料文档建模的本体设计模式](./airworthiness-review/aerospace-13-00460-v2.zh.md) (2026/5/13) Andréa Cartile、Catharine Marsden 和 Susan Liscouët-Hanke
 - [让数据为 Agentic AI 做好准备](./ontology/making-data-ready-for-agentic-ai.md) (2026/8/27) Pramod Sadalage 和 Prem Chandrasekaran
