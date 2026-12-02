@@ -85,5 +85,5 @@ Robert C. Martin  · 2014
 
 * **复核**（按隐藏注释中的「复核清单」逐项对照纸书）：
   * 导言：`section1.md`、`section3.md`、`section4.md`、`section5.md`、`section6.md`
-  * 正文：`ch1.md`～`ch6.md`、`ch18.md`、`ch19.md`、`ch22.md`、`ch27.md`、`ch28.md`～`ch30.md`
+  * 正文：`ch1.md`～`ch6.md`、`ch18.md`、`ch19.md`、`ch22.md`、`ch27.md`
   * 附录：`appendix-a.md`～`appendix-d.md`
