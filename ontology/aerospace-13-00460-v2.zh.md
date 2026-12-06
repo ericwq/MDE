@@ -125,8 +125,10 @@ Ray 等人 [47](#ref-47) 反映了类似的上下文依赖性挑战，并指出�
 尽管 LLM 在模型开发中的应用已取得重大进展 [58](#ref-58)，但 LLM 文献中也指出了建模复杂领域时的挑战 [59](#ref-59)。
 “复杂概念、专业术语以及实体之间错综复杂的关系” 以及结构化知识库的缺失，导致 LLM 输出不一致 [59](#ref-59)。
 对歧义性法规语言进行标注与重新格式化，会引入改变法规解释与预期含义的风险，从而影响模型结果。
-<ins>文献中识别的这些挑战凸显了一个空白：现有建模方法在表示飞机法规文档中领域特定、歧义且依赖上下文的自然语言方面有效性不足。</ins>
-<ins>Cartile 等人此前的研究 [30](#ref-30)（并得到近期文献 [28,31,60](#ref-28) 的支持）认为，本体建模是填补该空白最合适的方法。</ins>
+
+<ins>文献中识别的这些挑战凸显了一个空白：现有建模方法在表示飞机法规文档中领域特定、
+歧义且依赖上下文的自然语言方面有效性不足。
+Cartile 等人此前的研究 [30](#ref-30)（并得到近期文献 [28,31,60](#ref-28) 的支持）认为，本体建模是填补该空白最合适的方法。</ins>
 
 ### 2.2. 本体建模
 
@@ -471,8 +473,8 @@ ARP4754B 全文所引用的外部文档章节，大致可分两类。
 ### 3.5. 本体设计模式实现
 
 本体设计模式使用基于 SROIQ(D) 描述逻辑 [68](#ref-68) 的本体建模工具 Protégé [85,86](#ref-85) 实现，作为表示文本自然语言中所发现模式的建模方案。
-本文采用 Noy 与 McGuinness [63](#ref-63)、
-DeBellis [90](#ref-90) 以及 Insaurralde 与 Blasch [88](#ref-88) 提出的指南来开发本体模型。
+<ins>本文采用 Noy 与 McGuinness [63](#ref-63)、
+DeBellis [90](#ref-90) 以及 Insaurralde 与 Blasch [88](#ref-88) 提出的指南来开发本体模型。</ins>
 
 下文讨论所提出的本体设计模式与建模实现，包括*类（Class）*、
 *布尔真/假分类（Boolean true/false classification）*、
@@ -482,7 +484,7 @@ DeBellis [90](#ref-90) 以及 Insaurralde 与 Blasch [88](#ref-88) 提出的指�
 
 针对 ARP4754B 中识别出的类模式，所提出的类本体设计模式如图 6 所示。
 
-<img src="img/figure-6.png" width="30%" alt="" /><br/>
+<img src="img/figure-6.png" width="20%" alt="" /><br/>
 **图 6.** 针对 ARP4754B 的类本体设计模式。
 
 图 6 中的类结构包括 Artifact、Process、Reference、Requirement 与 Role 类。
@@ -595,8 +597,9 @@ true 来加以约束，满足该准则的个体将被推断为类 TypeAGenericEn
 
 ## 4. 验证与结果
 
-本节以指导材料文档用例，回答研究问题 “在数字化转型背景下，本体建模能否有效地表示飞机法规文档？”
-选取飞机取证领域另一学科的指导材料文档来验证该建模方法，并用以证明研究方法可重复应用于不同应用。
+本节通过一个指导材料文档用例，回答研究问题：“在数字化转型背景下，本体建模能否有效地表示飞机法规文档？”
+具体而言，本文选取飞机取证领域中另一学科的指导材料文档，用来验证第 3 节提出的建模方法，
+并借此表明该研究方法可重复地应用于不同的应用场景。
 
 ### 4.1. 法规文档选取
 
@@ -639,8 +642,12 @@ AC 21.101-1B 中出现频率最高的五个关键词及相应名词短语数量�
 | basis | certification basis<br>type certification basis<br>the basis | certification basis / type certification basis（同义） |
 | change | change(s)<br>design change(s)<br>type design change | change / design change / type design change（同义） |
 | | substantial change | substantial change |
-| | related and unrelated changes | related change |
-| product | product(s)<br>aeronautical product | unrelated change<br>aeronautical product / product（同义） |
+| | related and unrelated changes | related change<br>unrelated change |
+| product | product(s)<br>aeronautical product | aeronautical product / product（同义） |
+
+> **译注**：原表第 1 列为合并单元格，关键词 change 覆盖三行，故其后两行留空表示沿用上一行的 change；
+> 而“相关与不相关更改（related and unrelated changes）”一行对应 related change 与 unrelated change 两个本体概念，
+> 原表在概念列分两行排列，此处在同一单元格内以换行保留。
 
 以关键词 basis 为例，表 5 中它与名词短语 certification basis、
 type certification basis 及 the basis 相关联。
@@ -649,12 +656,13 @@ type certification basis 及 the basis 相关联。
 
 ### 4.3. 上下文分析
 
-使用 3.3 节所列的一系列问题对每个本体概念开展上下文分析，以识别定义、歧义性以及额外的相关概念，形成初始建模结构。
+<ins>使用 3.3 节所列的一系列问题对每个本体概念开展上下文分析，以识别定义、歧义性以及额外的相关概念，形成初始建模结构。</ins>
 通过 AC 21.101-1B 的上下文分析识别出的额外本体概念示例如表 6 所示。
 
 以该过程中识别出的额外概念为例，
 AC 21.101-1B（[35](#ref-35)，第 11 页）第 3.1.1 段中概念 certification 的一次出现具有如下上下文：
-“作为型号设计更改取证的申请方，您必须表明……”。
+“作为型号设计更改（type design change）取证（certification）的申请方，您必须表明……”。
+
 虽然 certification 与 type design change 已包含在表 5 所示 NLP 识别的初始概念中，
 但 applicant（申请方）并未包含在内。
 同样，certification、type design change 与 applicant 之间的关系也未出现在 NLP 软件输出中。
@@ -664,7 +672,7 @@ AC 21.101-1B（[35](#ref-35)，第 11 页）第 3.1.1 段中概念 certification
 
 **表 6.** 通过 AC 21.101-1B 上下文分析识别的本体概念示例。
 
-| 本体概念 | 本体概念 | 本体概念 | 本体概念 |
+| | | | |
 | --- | --- | --- | --- |
 | AffectedArea | EquivalentCertificationBasis | PhysicalChange | ProposedChange |
 | AgreedCertificationBasis | ExceptedProduct | PowerChange | RelatedChangeGroup |
@@ -688,6 +696,11 @@ AC 21.101-1B（[35](#ref-35)，第 11 页）第 3.1.1 段中概念 certification
 与 3.4 节针对 ARP4754B 提出的模式识别过程类似，在 AC 21.101-1B 的自然语言中识别出的模式包括分类模式、过程模式与引用模式，分述如下。
 
 #### 4.4.1. 分类模式
+
+> **译注**：本节所称 “模式” 指法规文本自然语言中反复出现的语言结构（再归入分类、过程、引用三类），
+> 由上下文分析（尤以 Q6 为准）人工判定；
+> 它并非 NLP 学科意义上的 “模式”（如抽取规则、正则/依存模板、词性序列模板），
+> NLP 工具在此仅提供词频、名词短语与文内位置等线索。模式与本体设计模式（ODP）的分工参见 3.4 节译注。
 
 在 AC 21.101-1B 中，分类仍是确定更改后飞机需要哪些法规构成取证基础的重要主题。
 对文档自然语言中的类与分类准则（class membership criteria）进行研究，对于识别反复出现的模式并开发本体是必要的。
@@ -791,6 +804,7 @@ AC 21.101-1B 自然语言模式识别评估中识别出的分类、过程与引�
 图 18b 所示的本体表示涉及使用以下数据属性断言，对照 AC 21.101-1B 的实质性准则对每项更改进行评估：
 *功率更改是否具有实质性影响（is power change substantially extensive）*、*设计更改是否具有实质性影响*、
 *重量更改是否具有实质性影响*以及*推力更改是否具有实质性影响*。
+
 该结构允许领域专家与模型交互，并对每个问题回答真或假。
 根据领域专家输入的结果，
 本体推理机按图 18d 所示约束将更改分类为 *NotSubstantialChange* 或 *SubstantialChange*，
