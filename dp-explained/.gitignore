@@ -1,0 +1,5 @@
+# 原版书 PDF 不纳入版本控制
+*.pdf
+
+# macOS 元数据
+.DS_Store
