@@ -33,6 +33,7 @@
 - [敏捷软件开发：原则、模式与实践](ppp/README.md) (2026/7/30~) ∂
 - ❄ [设计模式：可复用面向对象软件的基础](./design-patterns/README.md) (2026/10/8~10/22)
 - ❄ [模式孵化：应用设计模式](./pattern-hatching/README.md) (2026/10/25~11/1)
+- [设计模式解析：面向对象设计的新视角](./dp-explained/README.md) (2026/12/6~) ∂
 
 ### Rest API
 <!-- markdownlint-disable MD013 -->
