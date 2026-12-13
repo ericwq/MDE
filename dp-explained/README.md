@@ -14,9 +14,9 @@ Alan Shalloway, James R. Trott · 第 2 版 · 2004
 | 前置内容（内容简介、版权、献词、赞誉、系列） | 已完成 5/5 |
 | 前言 | 已完成 7/7 |
 | 分部导言 | 3/8 |
-| 正文（共 26 章） | 11/26 |
+| 正文（共 26 章） | 12/26 |
 
-最近完成：第 10 章 Bridge 模式（含 8 个小节，15 张插图，1 张关键特征表）。
+最近完成：第 11 章 Abstract Factory 模式（含 7 个小节，1 张表，8 张插图，1 张关键特征表）。
 
 ## 目录
 
@@ -109,7 +109,7 @@ Alan Shalloway, James R. Trott · 第 2 版 · 2004
     - [实战笔记：使用 Bridge 模式](./ch10/6.md)
     - [小结](./ch10/7.md)
     - [复习题](./ch10/8.md)
-  - [第 11 章 Abstract Factory 模式](./ch11/0.md) 🚧
+  - [第 11 章 Abstract Factory 模式](./ch11/0.md)
     - [Abstract Factory 模式简介](./ch11/1.md)
     - [学习 Abstract Factory 模式：一个例子](./ch11/2.md)
     - [学习 Abstract Factory 模式：实现它](./ch11/3.md)
