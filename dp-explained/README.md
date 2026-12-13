@@ -14,9 +14,9 @@ Alan Shalloway, James R. Trott · 第 2 版 · 2004
 | 前置内容（内容简介、版权、献词、赞誉、系列） | 已完成 5/5 |
 | 前言 | 已完成 7/7 |
 | 分部导言 | 3/8 |
-| 正文（共 26 章） | 7/26 |
+| 正文（共 26 章） | 8/26 |
 
-最近完成：第 6 章 Facade 模式（含 6 个小节，4 张插图）。
+最近完成：第 7 章 Adapter 模式（含 6 个小节，7 张插图）。
 
 ## 目录
 
@@ -77,7 +77,7 @@ Alan Shalloway, James R. Trott · 第 2 版 · 2004
     - [Facade 模式与 CAD/CAM 问题的关联](./ch6/4.md)
     - [小结](./ch6/5.md)
     - [复习题](./ch6/6.md)
-  - [第 7 章 Adapter 模式](./ch7/0.md) 🚧
+  - [第 7 章 Adapter 模式](./ch7/0.md)
     - [Adapter 模式简介](./ch7/1.md)
     - [学习 Adapter 模式](./ch7/2.md)
     - [实战笔记：Adapter 模式](./ch7/3.md)
