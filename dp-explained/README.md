@@ -14,9 +14,9 @@ Alan Shalloway, James R. Trott · 第 2 版 · 2004
 | 前置内容（内容简介、版权、献词、赞誉、系列） | 已完成 5/5 |
 | 前言 | 已完成 7/7 |
 | 分部导言 | 6/8 |
-| 正文（共 26 章） | 19/26 |
+| 正文（共 26 章） | 20/26 |
 
-最近完成：第 18 章 Observer 模式（含 7 个小节，5 张插图，4 张表，25 处边注，5 条脚注）。
+最近完成：第 19 章 Template Method 模式（含 7 个小节，7 张插图，1 张表，14 处边注，1 条脚注）。
 
 ## 目录
 
@@ -174,7 +174,7 @@ Alan Shalloway, James R. Trott · 第 2 版 · 2004
     - [实战笔记：使用 Observer 模式](./ch18/5.md)
     - [小结](./ch18/6.md)
     - [复习题](./ch18/7.md)
-  - [第 19 章 Template Method 模式](./ch19/0.md) 🚧
+  - [第 19 章 Template Method 模式](./ch19/0.md)
     - [国际电子商务系统案例研究的更多需求](./ch19/1.md)
     - [Template Method 模式](./ch19/2.md)
     - [将 Template Method 应用于国际电子商务系统案例研究](./ch19/3.md)
