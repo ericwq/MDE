@@ -160,10 +160,10 @@ Alan Shalloway, James R. Trott · 第 2 版 · 2004
     - [再多一点细节](./ch17/1.md)
     - [Decorator 模式](./ch17/2.md)
     - [把 Decorator 模式应用到案例研究](./ch17/3.md)
-    - [代码里发生了什么](./ch17/4.md)
-    - [另一个例子：输入／输出](./ch17/5.md)
-    - [实战笔记：使用 Decorator 模式](./ch17/6.md)
-    - [Decorator 模式的本质](./ch17/7.md)
+    - [另一个例子：输入／输出](./ch17/4.md)
+    - [实战笔记：使用 Decorator 模式](./ch17/5.md)
+    - [Decorator 模式的本质](./ch17/6.md)
+    - [小结](./ch17/7.md)
     - [复习题](./ch17/8.md)
 - [第六部分 模式的其他价值](./part6.md) 🚧
   - [第 18 章 Observer 模式](./ch18/0.md) 🚧
