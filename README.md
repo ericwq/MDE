@@ -30,10 +30,10 @@
 ### Design Patterns
 
 - [面向模式的软件架构：模式系统](./posa-1/README.md) (2026/3/24~4/7) ∂
-- [敏捷软件开发：原则、模式与实践](ppp/README.md) (2026/7/30~) ∂
+- ❄ [敏捷软件开发：原则、模式与实践](ppp/README.md) (2026/7/30~) ∂
 - ❄ [设计模式：可复用面向对象软件的基础](./design-patterns/README.md) (2026/10/8~10/22)
-- ❄ [模式孵化：应用设计模式](./pattern-hatching/README.md) (2026/10/25~11/1)
-- [设计模式解析：面向对象设计的新视角](./dp-explained/README.md) (2026/12/6~) ∂
+- [模式孵化：应用设计模式](./pattern-hatching/README.md) (2026/10/25~11/1)
+- ❄ [设计模式解析：面向对象设计的新视角](./dp-explained/README.md) (2026/12/6~) ∂
 
 ### Rest API
 <!-- markdownlint-disable MD013 -->
@@ -41,7 +41,7 @@
 - ❄ [API 设计模式](./rest/api-design-patterns/README.md) (2026/9/4~9/23)
 
 <!-- markdownlint-disable MD033 -->
-标 * 的书是我推荐的必读书目，需要反复研读，最好熟记于心。<br/>
+标 * 的书是我推荐的必读书目，需要反复研读，熟记于心。<br/>
 标 ∂ 的书暂未翻译完成。
 <!-- markdownlint-disable MD033 -->
 
