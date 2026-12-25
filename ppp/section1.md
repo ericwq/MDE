@@ -1,5 +1,7 @@
 # 第 1 部分 敏捷开发
 
+<!-- markdownlint-disable MD033 MD013 -->
+
 <center><img src="imgs/fig-section1-0.png" width="40%" alt=""/></center><br/>
 
 > <p align="right">“人际互动是复杂的，其影响从来都不是非常清晰和干净的，但它们比工作的任何其他方面都更重要。”</p>
