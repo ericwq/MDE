@@ -1,6 +1,6 @@
 # 附录 A UML 记法 I：CGI 示例
 
-<!-- markdownlint-disable MD033 MD013 MD046 -->
+<!-- markdownlint-disable MD033 MD013 -->
 
 软件的分析与设计，是一个亟需某种记法的过程。
 人们曾多次尝试创造这样的记法：流程图、数据流图、实体–关系图，等等。
@@ -15,16 +15,24 @@
 - RDD（Responsibility Driven Design，职责驱动设计），见 Wirfs-Brock 等人的描述。³
 - Coad/Yourdon，见 Peter Coad 与 Ed Yourdon 的描述。⁴
 
-在这些记法之中，Booch 94 和 OMT 远远是最重要的两个。
+在这些记法之中，Booch 94 和 OMT 的重要性远远超过其余几个。
 Booch 94 被誉为一种强有力的**设计**记法，而 OMT 则被认为在**分析**记法方面更强。
 
-    ¹ [BOOCH94]。
+<div style="display: block; text-align: left; font-size: 0.9em; color: #888; border-left: 3px solid #e5e5e5; padding-left: 10px; margin: 0.6em 0;">
+¹ <a href="#ref-1">[BOOCH94]</a>。
+</div>
 
-    ² [RUMBAUGH91]。
+<div style="display: block; text-align: left; font-size: 0.9em; color: #888; border-left: 3px solid #e5e5e5; padding-left: 10px; margin: 0.6em 0;">
+² <a href="#ref-2">[RUMBAUGH91]</a>。
+</div>
 
-    ³ [WIRFS90]。
+<div style="display: block; text-align: left; font-size: 0.9em; color: #888; border-left: 3px solid #e5e5e5; padding-left: 10px; margin: 0.6em 0;">
+³ <a href="#ref-3">[WIRFS90]</a>。
+</div>
 
-    ⁴ [COAD91A]。
+<div style="display: block; text-align: left; font-size: 0.9em; color: #888; border-left: 3px solid #e5e5e5; padding-left: 10px; margin: 0.6em 0;">
+⁴ <a href="#ref-4">[COAD91A]</a>。
+</div>
 
 这种二分法很有意思。
 在 20 世纪 80 年代末、90 年代初，人们曾认为面向对象的好处之一，就是分析与设计可以用同一种记法来表达。
@@ -112,7 +120,7 @@ UML 是一种单一的记法，但它有广泛的适用性。
 
 **报名人（Enroller）。**
 这个参与者为学员报名某门课程。
-它与系统交互，以选择合适的课程，并输入关于学员的信息和支付方式。
+他与系统交互，以选择合适的课程，并输入关于学员的信息和支付方式。
 
 **报名专员（Enrollment Clerk）。**
 这个参与者接收每次报名的电子邮件通知。
@@ -148,7 +156,7 @@ UML 是一种单一的记法，但它有广泛的适用性。
 系统提示报名人输入学员的姓名、电话号码、传真号码和电子邮件地址。
 系统还提示报名人选择首选的支付方式。
 
-<img src="imgs/fig-appA-uc2.png" width="30%" alt=""/><br/>
+<img src="imgs/fig-appA-uc2.png" width="30%" alt="用例图：“报名某门课程”的扩展点，及其与 “查看课程菜单” 的 «include» 关系"/><br/>
 
 扩展点：填写支付方式
 
@@ -194,7 +202,7 @@ UML 是一种单一的记法，但它有广泛的适用性。
 **用例 #2.3：以卡支付。**
 报名人被提示输入信用卡号、有效期，以及卡上显示的姓名。
 
-<img src="imgs/fig-appA-uc3.png" width="30%" alt=""/><br/>
+<img src="imgs/fig-appA-uc3.png" width="30%" alt="用例图：“报名某门课程” 被 “以采购订单支付”、“以支票支付”、“以卡支付” 三个用例 «extend»"/><br/>
 
 **用例扩展的记法。**
 上面展示的扩展用例，通过 «extend» 关系连接到被扩展的用例。
@@ -206,19 +214,19 @@ UML 是一种单一的记法，但它有广泛的适用性。
 报名专员选定一门课程，并输入一条消息的正文。
 系统把该消息发送到该班当前已报名全体学员的电子邮件地址。
 
-<img src="imgs/fig-appA-uc4.png" width="30%" alt=""/><br/>
+<img src="imgs/fig-appA-uc4.png" width="30%" alt="用例图：报名专员与学员参与 “向学员发送电子邮件消息” 用例"/><br/>
 
 **用例 #4：设置出勤。**
 报名专员选定一个班级和一名当前已报名该班的学员。
 系统呈现该学员，并显示该学员是否出勤，以及该学员的付款是否已收到。
 报名专员随后可以更改出勤状态或付款状态。
 
-<img src="imgs/fig-appA-uc5a.png" width="35%" alt=""/><br/>
+<img src="imgs/fig-appA-uc5a.png" width="35%" alt="用例图：报名专员参与 “设置出勤” 用例"/><br/>
 
 **用例 #5：获取学员状态。**
 报名专员选定他所关心的学员。
 
-<img src="imgs/fig-appA-uc5b.png" width="35%" alt=""/><br/>
+<img src="imgs/fig-appA-uc5b.png" width="35%" alt="用例图：“获取学员状态” 及其两个 «extend» 用例"/><br/>
 
 扩展点：“选择关心的学员”
 
@@ -279,11 +287,9 @@ UML 是一种单一的记法，但它有广泛的适用性。
 对分析人员和设计人员来说，重要的是认识到：领域模型是一种描述性工具，用来帮助人记录他们的决定并相互交流。
 领域模型中的对象未必与软件的面向对象设计相对应，即便对应，也不会带来很大的好处。⁵
 
-    ⁵ [JACOBSON]，第 133 页：“我们并不认为最好的（最稳定的）系统是仅通过使用与现实世界实体相对应的对象建造出来的……”
-
-    另见第 167 页：“在[其他]方法中，这个[领域]模型也会构成实际实现的基础；也就是说，在实现期间对象被直接映射到类上。然而，在 OOSE 中情况并非如此，[…]。我们在这种方法上的经验告诉我们，事情不是这样。相反，我们开发一个分析模型，它在面对未来变化时更为健壮、更易维护，而不是用一个问题领域模型来充当设计与实现的基础。”
-
-    [BOOCH96]，第 108 页：“……在不成熟的项目中有一种倾向，把分析所得的领域模型视为可以直接编码[…]，从而跳过任何进一步的设计。健康的项目认识到还有相当多的工作要做，涉及并发、序列化、安全、分布等等问题，并且设计模型最终可能在若干微妙的方面看起来相当不同。”
+<div style="display: block; text-align: left; font-size: 0.9em; color: #888; border-left: 3px solid #e5e5e5; padding-left: 10px; margin: 0.6em 0;">
+⁵ <a href="#ref-5">[JACOBSON]</a>，第 133 页：“我们并不认为最好的（最稳定的）系统是仅通过使用与现实世界实体相对应的对象建造出来的……”<br/><br/>另见第 167 页：“在[其他]方法中，这个[领域]模型也会构成实际实现的基础；也就是说，在实现期间对象被直接映射到类上。然而，在 OOSE 中情况并非如此，[…]。我们在这种方法上的经验告诉我们，事情不是这样。相反，我们开发一个分析模型，它在面对未来变化时更为健壮、更易维护，而不是用一个问题领域模型来充当设计与实现的基础。”<br/><br/><a href="#ref-8">[BOOCH96]</a>，第 108 页：“……在不成熟的项目中有一种倾向，把分析所得的领域模型视为可以直接编码[…]，从而跳过任何进一步的设计。健康的项目认识到还有相当多的工作要做，涉及并发、序列化、安全、分布等等问题，并且设计模型最终可能在若干微妙的方面看起来相当不同。”
+</div>
 
 在 Booch 94 和 OMT 中，领域模型图与表示软件结构和设计的图无法区分。
 在最糟糕的情况下，领域模型图被当作高层设计文档，并因此被用来设定软件本身的高层结构。
@@ -328,7 +334,7 @@ UML 是一种单一的记法，但它有广泛的适用性。
 构造型出现在名字上方，用角引号（法文引号 «»）括起来。
 特性出现在名字下方偏右，用花括号括起来。（见下图。）
 
-<img src="imgs/fig-appA-side1.png" width="25%" alt=""/><br/>
+<img src="imgs/fig-appA-side1.png" width="25%" alt="UML 名字分区中构造型与特性的记法示例"/><br/>
 
 构造型是指代被表示的 UML 类 “种类” 的名字。
 在 UML 中，类不过是一个可以有属性和操作的具名实体。
@@ -391,10 +397,10 @@ UML 是一种单一的记法，但它有广泛的适用性。
 [Fig A-4](#fig-a-4) 中的所有关联都有名字，尽管这并不是一条规则。
 注意这些名字是动词或动词短语。
 名字旁边的黑色小三角指向由两个实体和关联所构成的句子的谓语。
-于是，“课程目录提供许多课程” “班次计划表安排许多班次”，以及 “许多学员报名一个班次”。
+于是，“课程目录提供许多课程”、“班次计划表安排许多班次”，以及 “许多学员报名一个班次”。
 
 在上面的句子里，凡是对应关系上出现 “0..*” 图标的地方，我都用了 “许多” 这个词。
-这个图标是可以放在关联端点上的若干 **多重性（multiplicity）** 图标之一。
+这个图标是若干可以标在关联端点上的 **多重性（multiplicity）** 图标之一。
 它们表示参与该关联的实体数量。
 默认的多重性是 “1”。（见题为 “多重性” 的侧边栏。）
 
@@ -504,7 +510,7 @@ CGI 程序画成其中写有 “CGI” 的圆圈。
 如果表单数据无效，它就生成报名错误（Enrollment Error）页面；否则它生成确认页面，并发送必要的电子邮件消息。（回到用例 #2。）
 
 **增强灵活性。**
-敏锐的读者会看出，这个组件模型里内建了一种相当讨厌的不灵活性。
+敏锐的读者会看出，这个组件模型里固化着一种相当讨厌的僵化。
 CGI 程序生成了大多数 Web 页面。
 这意味着 Web 页面里的 HTML 文本必须包含在 CGI 程序之中。
 这就使修改 Web 页面变成修改并重新构建 CGI 程序的事。
@@ -515,7 +521,9 @@ CGI 程序生成了大多数 Web 页面。
 这意味着这些 CGI 程序有一个共同点。
 它们都读取模板 HTML 文件，并把各自的那点 HTML 加进去。⁶
 
-    ⁶ 本章写于 XSLT 出现之前很久。如今，我们很可能会让 CGI 脚本（或 servlet）生成 XML，然后调用一个 XSLT 脚本来把它翻译成 HTML，以此解决这个问题。另一方面，用 XSLT 生成 HTML 仍然不能让我们用一个漂亮的所见即所得编辑器来设计 Web 页面。有时我觉得，本章勾画的模板方案在许多场合会更好。
+<div style="display: block; text-align: left; font-size: 0.9em; color: #888; border-left: 3px solid #e5e5e5; padding-left: 10px; margin: 0.6em 0;">
+⁶ 本章写于 XSLT 出现之前很久。如今，我们很可能会让 CGI 脚本（或 servlet）生成 XML，然后调用一个 XSLT 脚本来把它翻译成 HTML，以此解决这个问题。另一方面，用 XSLT 生成 HTML 仍然不能让我们用一个漂亮的所见即所得编辑器来设计 Web 页面。有时我觉得，本章勾画的模板方案在许多场合会更好。
+</div>
 
 [Fig A-7](#fig-a-7) 展示了由此得到的组件图。
 注意我加了一个 WT 图标。
@@ -535,7 +543,7 @@ CGI 程序知道（依赖）HTML 模板。
 这是因为这些页面只在运行时刻存在。
 它们是 HTML 模板的实例。
 在 UML 中，惯例是给实例加下划线。
-实例是由某种规格源文档）生成的软件元素。
+实例是由某种规格（源文档）生成的软件元素。
 关于这一点我们后面还会说更多。
 眼下只需认识到：名字未加下划线的元素，表示必须手写、并充当规格的元素。
 名字加下划线的元素，则是某个从那些规格生成它们的流程的产物。
@@ -546,7 +554,7 @@ HTML 模板为这个应用的架构提供了很大的灵活性。
 CGI 程序如何把自己生成的输出放到 HTML 模板中正确的位置上？
 
 我们可能考虑在 HTML 模板文件中放一个特殊的 HTML 标签。
-这样的标签会标记出 CGI 程序插入其输出的位置。
+这样的标签会标出 CGI 程序应在被生成的 HTML 文件中插入输出的位置。
 然而，这些被生成的 Web 页面可能有若干个区段，每个区段都可能需要自己的插入点，供 CGI 插入 HTML。
 于是，每个 HTML 模板可以有不止一个插入标签，而 CGI 将必须能够以某种方式规定哪段输出与哪个标签相配。
 
@@ -558,12 +566,12 @@ CGI 程序如何把自己生成的输出放到 HTML 模板中正确的位置上�
 
 ```cpp
 HTMLTemplate myPage("mypage.htmp");
-myPage.insert(“header”, "<h1> this is a header </h1>\n");
+myPage.insert("header", "<h1> this is a header </h1>\n");
 cout << myPage.Generate();
 ```
 
 这将把由模板 `mypage.html` 生成的 HTML 送到 `cout`，
-其中标签 `<insert header>` 被替换为字符串 `“<h1> this is a header </h1>\n”`。
+其中标签 `<insert header>` 被替换为字符串 `"<h1> this is a header </h1>\n"`。
 
 [Fig A-8](#fig-a-8) 展示了我们可以如何设计 `HTMLTemplate` 类。
 这个类把模板文件的名字作为一个属性持有。
@@ -645,13 +653,15 @@ cout << myPage.Generate();
 
 </div><br/>
 
-    ᵃ 有一个例外。不允许对象之间存在自反的或循环的聚合关系。也就是说，实例不能参与一个聚合环。如果没有这条规则，环中的所有实例都会成为自身的一部分。也就是说，一个部分可以包含它的整体。注意，这条规则并不阻止类参与聚合环；它只是限制它们的实例。
+<div style="display: block; text-align: left; font-size: 0.9em; color: #888; border-left: 3px solid #e5e5e5; padding-left: 10px; margin: 0.6em 0;">
+ᵃ 有一个例外。不允许对象之间存在自反的或循环的聚合关系。也就是说，实例不能参与一个聚合环。如果没有这条规则，环中的所有实例都会成为自身的一部分。也就是说，一个部分可以包含它的整体。注意，这条规则并不阻止类参与聚合环；它只是限制它们的实例。
+</div>
 
 **数据库接口层。**
 每个 CGI 程序还必须能访问表示课程、班级、学员等的数据。
 我们把这称为培训数据库。
 这个数据库的形式尚无定论。
-它可以是存放在一个关系数据库中，也可以是存放在一组平面文件中。
+它可以存放在关系数据库中，也可以存放于一组平面文件里。
 我们不希望应用的架构依赖于数据存储的形式。
 我们希望当数据库的形式发生变化时，每个应用的大部分保持不变。
 于是，我们通过在中间插入一个**数据库接口层（database interface layer，DIL）**，把应用与数据库隔开。
@@ -683,13 +693,13 @@ DIL 依赖应用，DIL 依赖数据库。
 包画成一个大矩形，在大矩形左上方带一个小矩形的 “标签”。
 通常，包的名字放在大矩形中。
 
-<img src="imgs/fig-appA-side8.png" width="20%" alt=""/><br/>
+<img src="imgs/fig-appA-side8.png" width="20%" alt="包图标：包名放在上方的小矩形中"/><br/>
 
 包也可以画成把包名放在 “标签” 里、把包的内容放在大矩形里。
 内容可以是类、文件或其他包。
 每个都可以加上（`-`、`+`、`#`）封装图标作前缀，表示它们在包内是私有、公有还是受保护的。
 
-<img src="imgs/fig-appA-side9.png" width="20%" alt=""/><br/>
+<img src="imgs/fig-appA-side9.png" width="20%" alt="包内元素的封装图标前缀（-、+、#）"/><br/>
 
 包可以用两种不同关系之一连接。
 虚线箭头叫做导入依赖（import dependency）。
@@ -746,7 +756,9 @@ DIL 中的类通过 *实现（realizes）* 关系绑定到这些接口上；实�
 在 Java 中，这些将代表 “implements” 关系。
 在 C++ 中，它们将代表继承。
 
-    ⁷ 抽象类至少有一个纯（或抽象）方法。
+<div style="display: block; text-align: left; font-size: 0.9em; color: #888; border-left: 3px solid #e5e5e5; padding-left: 10px; margin: 0.6em 0;">
+⁷ 抽象类至少有一个纯（或抽象）方法。
+</div>
 
 接口是物理结构。
 在 C++ 和 Java 这样的语言中，它们有源代码对应物。
@@ -754,7 +766,7 @@ DIL 中的类通过 *实现（realizes）* 关系绑定到这些接口上；实�
 在 [Fig A-10](#fig-a-10) 中，我们画了从接口到它们所表示类型的实现关系。
 这不表示一种物理关系，也没有任何对应的源代码。
 在这个情形中，实现关系展示的是物理设计实体与领域模型之间的对应。
-这种对应很少像这里描绘的那样清晰明确。
+这种对应很少像这里画的这样清晰。
 
 [Fig A-9](#fig-a-9) 中各包之间的导入关系，在 [Fig A-10](#fig-a-10) 中通过双冒号的使用表现出来。
 `DIL::Session` 类是一个名为 `Session` 的类，它存在于 DIL 包中，并对培训应用包可见（已被导入到其中）。
@@ -762,11 +774,11 @@ DIL 中的类通过 *实现（realizes）* 关系绑定到这些接口上；实�
 
 **班次菜单生成器。**
 回到 [Fig A-7](#fig-a-7)，我们看到第一个 CGI 程序是 `SessionMenuGenerator`。
-这个程序对应[第 469 页](./appendix-a.md) 上文中的第一个用例。
+这个程序对应上文（第 469 页）的用例 #1。
 这个 CGI 程序的设计长什么样？
 
 显然，它必须构建出班次计划表的 HTML 表示。
-于是，我们需要一个 `HTMLTemplate`，把班次菜单的模板与来自班次计划表的实际数据合并起来。
+于是，我们需要一个 `HTMLTemplate`，把班次菜单的套版文字（boilerplate）与来自班次计划表的实际数据合并起来。
 此外，程序将使用 `SessionSchedule` 接口，访问数据库中的 `Session` 和 `Course` 实例，以取得它们的名称、时间、地点和费用。
 [Fig A-11](#fig-a-11) 展示了一张描述这个过程的序列图。
 
@@ -782,7 +794,9 @@ DIL 中的类通过 *实现（realizes）* 关系绑定到这些接口上；实�
 循环中的最后一个动作，是用所有这些信息创建一条行项，并在 `Schedule` 插入点处把它 `Insert` 到 `HTMLTemplate` 对象中。
 循环结束后，`SessionMenuGenerator` 调用 `HTMLTemplate` 的 `Generate` 方法，然后销毁它。
 
-    ⁸ 本章写于 STL 普及之前。当时我使用的是自己的容器库，它带有模板化的迭代器。
+<div style="display: block; text-align: left; font-size: 0.9em; color: #888; border-left: 3px solid #e5e5e5; padding-left: 10px; margin: 0.6em 0;">
+⁸ 本章写于 STL 普及之前。当时我使用的是自己的容器库，它带有模板化的迭代器。
+</div>
 
 **记法。**
 [Fig A-11](#fig-a-11) 序列图上各矩形内的名字带下划线。
@@ -819,7 +833,7 @@ DIL 中的类通过 *实现（realizes）* 关系绑定到这些接口上；实�
 循环的完成条件写在该框的底部。
 在这个情形中，被围住的消息将重复执行，直到 `iterator<Session>` 内的所有 `Session` 对象都被检查过。
 
-注意有两条消息箭头被重载了不止一条消息。
+注意，有两个消息箭头各自承载了不止一条消息。
 这只是一种简写，用以尽量减少箭头的数量。
 这些消息按所述的顺序发送，返回值也按同样的顺序返回。
 
@@ -834,7 +848,9 @@ DIL 中的类通过 *实现（realizes）* 关系绑定到这些接口上；实�
 在 C++、Java 或 Eifel 这样的静态语言中，该对象应当属于序列图中所命名的类，或者属于从序列图中所命名的类或接口派生的类。
 在 Smalltalk 或 Objective-C 这样的动态语言中，只要对象符合序列图中所命名的接口就足够了。⁹
 
+<div style="display: block; text-align: left; font-size: 0.9em; color: #888; border-left: 3px solid #e5e5e5; padding-left: 10px; margin: 0.6em 0;">
 ⁹ 如果你不懂这一点，不用担心。在 Smalltalk 和 Objective-C 这样的动态语言中，你可以向任何对象发送任何消息。编译器不会检查该对象能否接受那条消息。如果在运行时刻向一个不认识该消息的对象发送消息，就会发生运行时刻错误。于是，两个完全不同、彼此无关的对象有可能接受相同的消息。这样的对象被说成符合同一个接口。
+</div>
 
 于是，[Fig A-11](#fig-a-11) 中的 `SessionSchedule` 对象，指的是这样一个对象：它的类实现或派生自 `SessionSchedule` 接口。
 
@@ -857,6 +873,11 @@ DIL 中的类通过 *实现（realizes）* 关系绑定到这些接口上；实�
 
 带 «parameter» 构造型的关联表明：这些对象通过方法参数或返回值相互认识。
 
+> 译注：原书正文此处写作 «creates»，但 Fig A-12 中同一条依赖标注的是 «instantiates»；
+> 两者所指相同——该依赖表示 `SessionMenuGenerator` 负责创建 `HTMLTemplate` 的实例。
+> 译文照录原书，未作统一。
+> 同样地，下文提到的 «parameter» 构造型在 Fig A-12 中也未标出，该图仅画出了箭头本身。
+
 **SessionMenuGenerator 对象如何获得控制？**
 [Fig A-11](#fig-a-11) 中 `SessionMenuGenerator` 生命线上的激活矩形，没有展示它是如何被启动的。
 据推测，某个更高层的实体（比如 `main()`）调用了 `SessionMenuGenerator` 上的一个方法。
@@ -877,7 +898,7 @@ CGI 程序通常是在用户在浏览器屏幕上填好表单之后，由浏览�
 例如：
 
 ```cpp
-string course = GetValue(“course”);
+string course = GetValue("course");
 ```
 
 于是，`main()` 创建 `CGIProgram`，并通过把标准输入流传给它的构造函数来为它备好所需数据。
@@ -888,7 +909,7 @@ string course = GetValue(“course”);
 我们想让 `main()` 函数是通用的，可它必须创建 `CGIProgram` 的适当派生类，而这样的派生类有很多。
 我们如何避免有多个 `main()` 函数？
 
-我们可以用**链接期多态**来解决这个问题。
+我们可以用链接期多态来解决这个问题。
 也就是说，我们在 `CGIProgram` 类的实现文件（即 `cgiProgram.cc`）中实现 `main()`。
 在 `main()` 的函数体中，我们声明一个名为 `CreateCGI` 的全局函数。
 但我们不实现这个函数。
@@ -908,25 +929,25 @@ CGI 程序的作者不再需要编写 `main()` 程序。
 
 ## 小结
 
-本章中，我们借助一个简单的例子，走过了 UML 记法的很大一部分。
-我们展示了软件开发不同阶段所使用的各种记法惯例。
-我们展示了如何用用例和类型来分析一个问题，从而形成一个应用领域模型。
-我们展示了如何把类、对象和组件组合成静态与动态的图，来描述软件的架构与构造。
-我们展示了每一个这些概念的 UML 记法，并演示了记法可以如何使用。
-而且（这一点绝非最不重要）：我们展示了所有这些概念和记法如何参与软件设计的推理。
+本章以一个简单的例子为载体，把 UML 记法相当大的一部分过了一遍。
+我们展示了软件开发各阶段所用的各种记法惯例。
+我们展示了如何用用例和类型来分析问题，进而形成应用领域模型。
+我们展示了如何把类、对象和组件组合进静态图与动态图中，用以描述软件的架构与构造。
+我们展示了上述每一个概念对应的 UML 记法，并演示了这些记法如何使用。
+同样重要的是，我们展示了所有这些概念和记法如何参与软件设计的推理。
 
-关于 UML 和软件设计，还有更多要学。
-下一章将用另一个例子来探讨更多的 UML，以及不同的分析与设计权衡。
+关于 UML 和软件设计，还有许多可学之处。
+下一章将用另一个例子，探讨 UML 的更多内容，以及不同的分析与设计权衡。
 
 ## 参考文献
 
 <!-- markdownlint-disable MD013 -->
-1. Booch, Grady. Object Oriented Analysis and Design with Applications, 2nd ed. Benjamin Cummings: 1994.
-2. Rumbaugh, et al. Object Oriented Modeling and Design. Prentice Hall: 1991.
-3. Wirfs-Brock, Rebecca, et al. Designing Object-Oriented Software. Prentice Hall: 1990.
-4. Coad, Peter, and Ed Yourdon. Object Oriented Analysis. Yourdon Press: 1991.
-5. Jacobson, Ivar. Object Oriented Software Engineering a Use Case Driven Approach. Addison–Wesley, 1992.
-6. Cockburn, Alistair. Structuring Use Cases with Goals. <http://members.aol.com/acockburn/papers/usecass.htm>.
-7. Kennedy, Edward. Object Practitioner’s Guide. <http://www.zoo.co.uk/~z0001039/PracGuides>. November 29, 1997.
-8. Booch, Grady. Object Solutions. Addison–Wesley, 1995.
-9. Gamma, et al. Design Patterns. Addison–Wesley, 1995.
+1. <a id="ref-1"></a>Booch, Grady. Object Oriented Analysis and Design with Applications, 2nd ed. Benjamin Cummings: 1994.
+2. <a id="ref-2"></a>Rumbaugh, et al. Object Oriented Modeling and Design. Prentice Hall: 1991.
+3. <a id="ref-3"></a>Wirfs-Brock, Rebecca, et al. Designing Object-Oriented Software. Prentice Hall: 1990.
+4. <a id="ref-4"></a>Coad, Peter, and Ed Yourdon. Object Oriented Analysis. Yourdon Press: 1991.
+5. <a id="ref-5"></a>Jacobson, Ivar. Object Oriented Software Engineering a Use Case Driven Approach. Addison–Wesley, 1992.
+6. <a id="ref-6"></a>Cockburn, Alistair. Structuring Use Cases with Goals. <http://members.aol.com/acockburn/papers/usecass.htm>.
+7. <a id="ref-7"></a>Kennedy, Edward. Object Practitioner’s Guide. <http://www.zoo.co.uk/~z0001039/PracGuides>. November 29, 1997.
+8. <a id="ref-8"></a>Booch, Grady. Object Solutions. Addison–Wesley, 1995.
+9. <a id="ref-9"></a>Gamma, et al. Design Patterns. Addison–Wesley, 1995.
