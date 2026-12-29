@@ -258,8 +258,9 @@ UML 是一种单一的记法，但它有广泛的适用性。
 这张图把系统中的所有用例都放在一个表示系统边界的矩形里。
 参与者被置于系统之外，并通过显示数据流动方向的关联连接到用例上。
 
-<img src="imgs/fig-appA-1.png" width="55%" alt="Fig A-1 系统边界图"/><br/>
 <a id="fig-a-1"></a>
+
+<img src="imgs/fig-appA-1.png" width="55%" alt="Fig A-1 系统边界图"/><br/>
 *Fig A-1 系统边界图*
 
 **我们用这些图做什么？**
@@ -307,8 +308,9 @@ UML 是一种单一的记法，但它有广泛的适用性。
 我们在领域模型中（见 [Fig A-2](#fig-a-2)）通过描绘两个表示领域中抽象的实体来展示它：`CourseCatalog` 实体和 `Course` 实体。
 `CourseCatalog` 实体提供许多 `Course` 实体。
 
-<img src="imgs/fig-appA-2.png" width="60%" alt="Fig A-2 课程目录实体的领域模型"/><br/>
 <a id="fig-a-2"></a>
+
+<img src="imgs/fig-appA-2.png" width="60%" alt="Fig A-2 课程目录实体的领域模型"/><br/>
 *Fig A-2 课程目录实体的领域模型*
 
 **领域模型的记法。**
@@ -373,8 +375,9 @@ UML 是一种单一的记法，但它有广泛的适用性。
 因此，为进一步加强这些图之间的差异，从现在起我们将用云朵图标来表示 «type» 类。
 这使 [Fig A-2](#fig-a-2) 中课程目录实体的领域模型变成 [Fig A-3](#fig-a-3) 的样子。
 
-<img src="imgs/fig-appA-3.png" width="55%" alt="Fig A-3 使用云朵图标的课程目录领域模型"/><br/>
 <a id="fig-a-3"></a>
+
+<img src="imgs/fig-appA-3.png" width="55%" alt="Fig A-3 使用云朵图标的课程目录领域模型"/><br/>
 *Fig A-3 使用云朵图标的课程目录领域模型*
 
 **补全领域模型。**
@@ -388,8 +391,9 @@ UML 是一种单一的记法，但它有广泛的适用性。
 我们把第二个叫 `Session`（班次）。
 它表示某一门课程的日期、地点或讲师。（见 [Fig A-4](#fig-a-4)。）
 
-<img src="imgs/fig-appA-4.png" width="55%" alt="Fig A-4 课程与班次"/><br/>
 <a id="fig-a-4"></a>
+
+<img src="imgs/fig-appA-4.png" width="55%" alt="Fig A-4 课程与班次"/><br/>
 *Fig A-4 课程与班次*
 
 **记法。**
@@ -472,8 +476,9 @@ UML 是一种单一的记法，但它有广泛的适用性。
 将有多少个 Web 页面，它们将调用哪些 CGI 程序？
 [Fig A-5](#fig-a-5) 展示了我们可以如何着手规定这一点。
 
-<img src="imgs/fig-appA-5.png" width="50%" alt="Fig A-5 班次菜单的架构"/><br/>
 <a id="fig-a-5"></a>
+
+<img src="imgs/fig-appA-5.png" width="50%" alt="Fig A-5 班次菜单的架构"/><br/>
 *Fig A-5 班次菜单的架构*
 
 **记法。**
@@ -494,8 +499,9 @@ UML 是一种单一的记法，但它有广泛的适用性。
 Web 页面画成其中带一个 ‘W’ 的页面。
 CGI 程序画成其中写有 “CGI” 的圆圈。
 
-<img src="imgs/fig-appA-6.png" width="55%" alt="Fig A-6 报名相关组件"/><br/>
 <a id="fig-a-6"></a>
+
+<img src="imgs/fig-appA-6.png" width="55%" alt="Fig A-6 报名相关组件"/><br/>
 *Fig A-6 报名相关组件*
 
 **组件流。**
@@ -534,8 +540,9 @@ CGI 程序生成了大多数 Web 页面。
 但记住它们是依赖关系，不是数据流。
 CGI 程序知道（依赖）HTML 模板。
 
-<img src="imgs/fig-appA-7.png" width="60%" alt="Fig A-7 把 HTML 模板加入报名组件图"/><br/>
 <a id="fig-a-7"></a>
+
+<img src="imgs/fig-appA-7.png" width="60%" alt="Fig A-7 把 HTML 模板加入报名组件图"/><br/>
 *Fig A-7 把 HTML 模板加入报名组件图*
 
 **规格与实例的二分。**
@@ -578,8 +585,9 @@ cout << myPage.Generate();
 它还有若干方法，允许为具名的插入点插入替换字符串。
 `HTMLTemplate` 的实例将包含一个映射，把插入点名字关联到替换字符串。
 
-<img src="imgs/fig-appA-8.png" width="60%" alt="Fig A-8 HTMLTemplate 的设计"/><br/>
 <a id="fig-a-8"></a>
+
+<img src="imgs/fig-appA-8.png" width="60%" alt="Fig A-8 HTMLTemplate 的设计"/><br/>
 *Fig A-8 HTMLTemplate 的设计*
 
 **记法。**
@@ -673,8 +681,9 @@ DIL 依赖应用，DIL 依赖数据库。
 它也允许我们更换应用而不更换数据库。
 我们可以完全替换掉数据库的格式或引擎，而不影响应用。
 
-<img src="imgs/fig-appA-9.png" width="60%" alt="Fig A-9 数据库接口层的依赖特征"/><br/>
 <a id="fig-a-9"></a>
+
+<img src="imgs/fig-appA-9.png" width="60%" alt="Fig A-9 数据库接口层的依赖特征"/><br/>
 *Fig A-9 数据库接口层的依赖特征*
 
 **记法。**
@@ -744,8 +753,9 @@ DIL 依赖应用，DIL 依赖数据库。
 它们将被培训应用包内的其他类用来访问数据库中的数据。
 注意，[Fig A-10](#fig-a-10) 中依赖的方向，与 [Fig A-9](#fig-a-9) 中各包之间导入关系的方向相对应。
 
-<img src="imgs/fig-appA-10.png" width="80%" alt="Fig A-10 培训应用包中的数据库接口类"/><br/>
 <a id="fig-a-10"></a>
+
+<img src="imgs/fig-appA-10.png" width="80%" alt="Fig A-10 培训应用包中的数据库接口类"/><br/>
 *Fig A-10 培训应用包中的数据库接口类*
 
 **记法。**
@@ -782,8 +792,9 @@ DIL 中的类通过 *实现（realizes）* 关系绑定到这些接口上；实�
 此外，程序将使用 `SessionSchedule` 接口，访问数据库中的 `Session` 和 `Course` 实例，以取得它们的名称、时间、地点和费用。
 [Fig A-11](#fig-a-11) 展示了一张描述这个过程的序列图。
 
-<img src="imgs/fig-appA-11.png" width="90%" alt="Fig A-11 SessionMenuGenerator 序列图"/><br/>
 <a id="fig-a-11"></a>
+
+<img src="imgs/fig-appA-11.png" width="90%" alt="Fig A-11 SessionMenuGenerator 序列图"/><br/>
 *Fig A-11 SessionMenuGenerator 序列图*
 
 `SessionMenuGenerator` 对象由 `main` 创建，并控制整个应用。
@@ -860,8 +871,9 @@ DIL 中的类通过 *实现（realizes）* 关系绑定到这些接口上；实�
 这是因为图中所示的类都没有持有指向其他类的实例变量。
 所有这些关系都是瞬态的，即它们都不会长过 [Fig A-11](#fig-a-11) 中 `SessionMenuGenerator` 生命线上那个激活矩形的执行期。
 
-<img src="imgs/fig-appA-12.png" width="70%" alt="Fig A-12 班次菜单生成器应用的静态模型"/><br/>
 <a id="fig-a-12"></a>
+
+<img src="imgs/fig-appA-12.png" width="70%" alt="Fig A-12 班次菜单生成器应用的静态模型"/><br/>
 *Fig A-12 班次菜单生成器应用的静态模型*
 
 `SessionMenuGenerator` 与 `SessionSchedule` 之间的关系值得特别一提。
@@ -923,8 +935,9 @@ CGI 程序的作者不再需要编写 `main()` 程序。
 该图还演示了用特性来显示这些函数实现在哪些文件中。
 注意 `CreateCGI` 函数被标注了特性 `{file=sessionMenuGenerator.cc}`。
 
-<img src="imgs/fig-appA-13.png" width="60%" alt="Fig A-13 CGI 程序的架构"/><br/>
 <a id="fig-a-13"></a>
+
+<img src="imgs/fig-appA-13.png" width="60%" alt="Fig A-13 CGI 程序的架构"/><br/>
 *Fig A-13 CGI 程序的架构*
 
 ## 小结
