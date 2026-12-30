@@ -1,8 +1,10 @@
 # 附录 C 两家公司的讽刺剧
 
+<!-- markdownlint-disable MD033 MD013 MD036 -->
+
 > “我真有点想加入一个俱乐部，好拿它照你脑袋砸！”
 > <p align="right">——Rufus T. Firefly</p>
-
+<br/>
 > 译注：原书本附录采用双栏对照排版，左栏 Rufus, Inc.（反面）、右栏 Rupert Industries（正面）。
 > 两栏事件平行推进；Markdown 无法真正呈现双栏，故本节按原书节拍逐段交替、以加粗栏名分隔。
 > 原书用 `* * *` 标记的时间跳跃以水平线表示；Rufus 内容加红色左条、Rupert 内容加绿色左条。
