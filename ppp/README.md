@@ -90,4 +90,3 @@ Robert C. Martin  · 2014
 
 * **复核**（按隐藏注释中的「复核清单」逐项对照纸书）：
   * 正文：`ch18.md`、`ch19.md`、`ch22.md`、`ch27.md`
-  * 附录：`appendix-c.md`
