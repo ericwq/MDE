@@ -1,5 +1,5 @@
 # 2 极限编程概述
-<!-- markdownlint-disable MD033 -->
+<!-- markdownlint-disable MD033 MD013 -->
 <center><img src="imgs/fig-ch2-0.png" width="40%" alt=""/></center><br/>
 
 > <p align="right">作为开发人员，我们需要记住，XP 并不是唯一的游戏。</p>
@@ -122,9 +122,11 @@ XP 团队通常会制定一个发布计划，规划出接下来的大约六个�
 
 Laurie Williams ² 和 Nosek ³ 的研究表明，结对并不会降低编程人员的工作效率，同时还能显著降低缺陷率。
 
+<div style="display: block; text-align: left; font-size: 0.9em; color: #888; border-left: 3px solid #e5e5e5; padding-left: 10px; margin: 0.6em 0;">
 ¹ 我见过这样的结对：其中一名成员控制键盘，另一名控制鼠标。<br/>
-² [Williams2000]，[Cockburn2001]。<br/>
-³ [Nosek]。<br/>
+² <a href="#ref-6">[Williams2000]</a>，<a href="#ref-7">[Cockburn2001]</a>。<br/>
+³ <a href="#ref-8">[Nosek]</a>。
+</div>
 
 ### 测试驱动开发
 
@@ -149,7 +151,9 @@ Laurie Williams ² 和 Nosek ³ 的研究表明，结对并不会降低编程人
 因此，以这种方式编写的代码设计往往耦合度要低得多。
 面向对象设计原则在帮助您实现这种解耦方面发挥着强大的作用</ins>。⁴
 
+<div style="display: block; text-align: left; font-size: 0.9em; color: #888; border-left: 3px solid #e5e5e5; padding-left: 10px; margin: 0.6em 0;">
 ⁴ 参见第二部分。
+</div>
 
 ### 集体所有权
 
@@ -163,7 +167,9 @@ Laurie Williams ² 和 Nosek ³ 的研究表明，结对并不会降低编程人
 如果你决定学习第二个专长，你可以认领相关任务，并与该领域的专家结对，他们会教你。
 你不会被局限在自己的专长之内。
 
+<div style="display: block; text-align: left; font-size: 0.9em; color: #888; border-left: 3px solid #e5e5e5; padding-left: 10px; margin: 0.6em 0;">
 ⁵ 我在这里并不是提倡三层架构，只是选择了三个常见的软件技术划分。
+</div>
 
 ### 持续集成
 
@@ -192,7 +198,9 @@ XP 团队使用非阻塞式源代码控制。
 如果系统的最终产物是 CD，他们就刻录 CD。
 如果系统的最终产物是活跃网站，他们就安装该网站（很可能是在测试服务器上）。
 
+<div style="display: block; text-align: left; font-size: 0.9em; color: #888; border-left: 3px solid #e5e5e5; padding-left: 10px; margin: 0.6em 0;">
 ⁶ Ron Jeffries 说：“从头到尾比你想象的要远。”
+</div>
 
 ### 可持续速度
 
@@ -219,7 +227,9 @@ XP 的规则是不允许团队加班。
 事实上，情况并非如此。
 此外，密歇根大学的一项研究表明，在 “作战室” 环境中工作不但不会干扰生产力，反而可能将生产力提高一倍。⁷
 
+<div style="display: block; text-align: left; font-size: 0.9em; color: #888; border-left: 3px solid #e5e5e5; padding-left: 10px; margin: 0.6em 0;">
 ⁷ <http://www.sciencedaily.com/releases/2000/12/001206144705.htm>
+</div>
 
 ### 规划游戏
 
@@ -278,7 +288,9 @@ XP人员不容忍代码重复。
 毕竟，如果两件事物相似，一定有某种抽象能够统一它们。
 因此，消除冗余的行为迫使团队创建许多抽象，并进一步降低耦合</ins>。
 
+<div style="display: block; text-align: left; font-size: 0.9em; color: #888; border-left: 3px solid #e5e5e5; padding-left: 10px; margin: 0.6em 0;">
 ⁸ 参见 [第 14 章](./ch14.md) "模板方法与策略：继承与委托"。
+</div>
 
 ### 重构 ⁹
 
@@ -301,7 +313,9 @@ XP 团队通过频繁的重构来逆转这种退化。
 重构是我们每隔一小时或半小时就会做的事情。
 通过重构，我们持续保持代码尽可能干净、简洁且富有表现力。
 
-⁹ [Fowler99]。
+<div style="display: block; text-align: left; font-size: 0.9em; color: #888; border-left: 3px solid #e5e5e5; padding-left: 10px; margin: 0.6em 0;">
+⁹ <a href="#ref-9">[Fowler99]</a>。
+</div>
 
 ### 隐喻
 
@@ -345,22 +359,19 @@ XP 实践者本质上是实用主义者，这种缺乏具体定义的情况让�
 我们称切片中的各个独立变量为 “碎屑”。
 总的来说，这是一个有用且有趣的隐喻。
 
-<i>「译注：
-
-核心思想：
-
-- 隐喻是一个 "共同的愿景" 或 "共享的故事"，让所有人（开发人员、客户、业务人员）对系统 "是什么" 有一个统一的理解
-- 它不是一个 UML 图或技术架构文档，而是一个简单、生动、容易记住的比喻
-
-经典例子：
-
-- C3 薪资系统（Kent Beck 最早实践 XP 的项目）：隐喻是 "一个巨大的电子表格"，所有计算像电子表格单元格一样互相关联
-- 电商系统：可以用 "超市" 或 "菜市场" 来比喻 —— 有货架（商品展示）、购物车、收银台（结算）、仓库（库存管理）
-- 搜索引擎：像一个巨大的 "图书馆卡片目录"
-- 操作系统：像一个 "交响乐团指挥" —— 协调硬件资源
-
-」
-</i>
+> **译注：**
+> <br/><br/>
+> 核心思想：
+>
+> - 隐喻是一个 "共同的愿景" 或 "共享的故事"，让所有人（开发人员、客户、业务人员）对系统 "是什么" 有一个统一的理解
+> - 它不是一个 UML 图或技术架构文档，而是一个简单、生动、容易记住的比喻
+>
+> 经典例子：
+>
+> - C3 薪资系统（Kent Beck 最早实践 XP 的项目）：隐喻是 "一个巨大的电子表格"，所有计算像电子表格单元格一样互相关联
+> - 电商系统：可以用 "超市" 或 "菜市场" 来比喻 —— 有货架（商品展示）、购物车、收银台（结算）、仓库（库存管理）
+> - 搜索引擎：像一个巨大的 "图书馆卡片目录"
+> - 操作系统：像一个 "交响乐团指挥" —— 协调硬件资源
 
 ## 结论
 
@@ -374,22 +385,20 @@ XP 是一种通用的优秀软件开发方法。
 
 ## 参考文献
 
-1. Dahl, Dijkstra. *Structured Programming*. New York: Hoare, Academic Press, 1972.
-2. Conner, Daryl R. *Leading at the Edge of Chaos*. Wiley, 1998.
-3. Cockburn, Alistair. *The Methodology Space*.
-Humans and Technology technical report HaT TR.97.03 (dated 97.10.03),
-<http://members.aol.com/acockburn/papers/methyspace/methyspace.htm>.
-4. Beck, Kent. *Extreme Programming Explained: Embracing Change*.
+1. <a id="ref-1"></a>Dahl, Dijkstra. *Structured Programming*. New York: Hoare, Academic Press, 1972.
+2. <a id="ref-2"></a>Conner, Daryl R. *Leading at the Edge of Chaos*. Wiley, 1998.
+3. <a id="ref-3"></a>Cockburn, Alistair. *The Methodology Space*. Humans and Technology technical report HaT TR.97.03 (dated 97.10.03), <http://members.aol.com/acockburn/papers/methyspace/methyspace.htm> .
+4. <a id="ref-4"></a>Beck, Kent. *Extreme Programming Explained: Embracing Change*.
 Reading, MA: Addison–Wesley, 1999.
-5. Newkirk, James, and Robert C. Martin. *Extreme Programming in Practice*.
+5. <a id="ref-5"></a>Newkirk, James, and Robert C. Martin. *Extreme Programming in Practice*.
 Upper Saddle River, NJ: Addison–Wesley, 2001.
-6. Williams, Laurie, Robert R. Kessler, Ward Cunningham, Ron Jeffries.
+6. <a id="ref-6"></a>Williams, Laurie, Robert R. Kessler, Ward Cunningham, Ron Jeffries.
 *Strengthening the Case for Pair Programming*. IEEE Software, July–Aug. 2000.
-7. Cockburn, Alistair, and Laurie Williams. *The Costs and Benefits of Pair Programming*.
+7. <a id="ref-7"></a>Cockburn, Alistair, and Laurie Williams. *The Costs and Benefits of Pair Programming*.
 XP2000 Conference in Sardinia, reproduced in
 *Extreme Programming Examined*, Giancarlo Succi, Michele Marchesi.
 Addison–Wesley, 2001.
-8. Nosek, J. T. *The Case for Collaborative Programming*.
+8. <a id="ref-8"></a>Nosek, J. T. *The Case for Collaborative Programming*.
 Communications of the ACM (1998): 105–108.
-9. Fowler, Martin. *Refactoring: Improving the Design of Existing Code*.
+9. <a id="ref-9"></a>Fowler, Martin. *Refactoring: Improving the Design of Existing Code*.
 Reading, MA: Addison–Wesley, 1999.
