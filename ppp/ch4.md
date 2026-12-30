@@ -1,5 +1,5 @@
 # 4 测试
-<!-- markdownlint-disable MD033 -->
+<!-- markdownlint-disable MD033 MD013 -->
 <center><img src="imgs/fig-ch4-0.png" width="40%" alt=""/></center><br/>
 
 > 火是黄金的试金石；逆境，是强者的试金石。
@@ -122,9 +122,11 @@ public void testMove()
 这些问题的解决方案是使用 *模拟对象（MOCK OBJECT）* 模式。³
 我们可以在 `Payroll` 的所有协作者之间插入接口，并创建实现这些接口的测试桩。
 
+<div style="display: block; text-align: left; font-size: 0.9em; color: #888; border-left: 3px solid #e5e5e5; padding-left: 10px; margin: 0.6em 0;">
 ¹ 如果你不了解 UML，有两个附录对其进行了非常详细的描述。参见附录 A 和 B，从第 467 页开始。<br/>
-² [Jeffries2001]。<br/>
-³ [Mackinnon2000]。
+² <a href="#ref-2">[Jeffries2001]</a>。<br/>
+³ <a href="#ref-1">[Mackinnon2000]</a>。
+</div>
 
 Fig 4-2 显示了这种结构。
 `Payroll` 类现在使用接口与 `EmployeeDatabase`、`CheckWriter` 和 `Employee` 进行通信。
@@ -184,8 +186,10 @@ public void testPayroll()
 <ins>单元测试是 *白盒测试* ⁴，验证系统的各个机制。
 验收测试是 *黑盒测试* ⁵，验证客户需求是否得到满足</ins>。
 
+<div style="display: block; text-align: left; font-size: 0.9em; color: #888; border-left: 3px solid #e5e5e5; padding-left: 10px; margin: 0.6em 0;">
 ⁴ 一种知道并依赖于被测模块内部结构的测试。<br/>
 ⁵ 一种不知道也不依赖于被测模块内部结构的测试。
+</div>
 
 验收测试由不了解系统内部机制的人员编写。
 它们可以由客户直接编写，或由附属于客户的一些技术人员（可能是 QA）编写。
@@ -334,5 +338,5 @@ Verify Paycheck EmpId 1429 GrossPay 3215.88
 ## 参考文献
 
 <!-- markdownlint-disable MD013 -->
-1. Mackinnon, Tim, Steve Freeman, and Philip Craig. *Endo-Testing: Unit Testing with Mock Objects*. *Extreme Programming Examined*. Addison–Wesley, 2001.
-2. Jeffries, Ron, et al., *Extreme Programming Installed*. Upper Saddle River, NJ: Addison–Wesley, 2001.
+1. <a id="ref-1"></a>Mackinnon, Tim, Steve Freeman, and Philip Craig. *Endo-Testing: Unit Testing with Mock Objects*. *Extreme Programming Examined*. Addison–Wesley, 2001.
+2. <a id="ref-2"></a>Jeffries, Ron, et al., *Extreme Programming Installed*. Upper Saddle River, NJ: Addison–Wesley, 2001.
