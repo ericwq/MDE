@@ -51,6 +51,8 @@
 
 下面是 martinfowler.com 上，Martin Fowler 的随笔 和 bliki 。
 
+- [片段：12月21日](tools/fragments/2026-12-21.md) (2026/12/21) Martin Fowler
+- [片段：12月15日](tools/fragments/2026-12-15.md) (2026/12/15) Martin Fowler
 - [片段：11月10日](tools/fragments/2026-11-10.md) (2026/11/10) Martin Fowler
 - [片段：10月28日](tools/fragments/2026-10-28.md) (2026/10/28) Martin Fowler
 - [片段：10月4日](tools/fragments/2026-10-04.md) (2026/10/04) Martin Fowler
