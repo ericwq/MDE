@@ -1,13 +1,19 @@
 # 附录 C 两家公司的讽刺剧
 
-<center><img src="imgs/fig-appC-0.png" width="40%" alt=""/></center><br/>
-
-> “我真想加入一个俱乐部，然后拿它敲你的脑袋！”
+> “我真有点想加入一个俱乐部，好拿它照你脑袋砸！”
 > <p align="right">——Rufus T. Firefly</p>
 
-> 译注：原书本附录采用双拦对照排版——左拦 Rufus, Inc.（反面案例），右拦 Rupert Industries（正面案例），两拦事件平行推进。Markdown 无法真正呈现双拦，故本节按原书段落节拍逐段交替，以加粗的栏名分隔；原书用 `* * *` 标记的时间跳跃，本节用水平线表示。
+> 译注：原书本附录采用双栏对照排版，左栏 Rufus, Inc.（反面）、右栏 Rupert Industries（正面）。
+> 两栏事件平行推进；Markdown 无法真正呈现双栏，故本节按原书节拍逐段交替、以加粗栏名分隔。
+> 原书用 `* * *` 标记的时间跳跃以水平线表示；Rufus 内容加红色左条、Rupert 内容加绿色左条。
+> 想表达的核心观点是：项目的进度与成败只能以“能工作软件 / 交付的价值”衡量，而非文档、阶段闸门或代码行数。
+> 基于经验式迭代、客户协作与可持续节奏的敏捷做法，根本性地胜过流程官僚与 command-and-control。
+> 两栏对照集中于：虚假里程碑 vs 可工作增量、经验式规划 vs 固定日期、工程实践 vs 工具拜物、可持续节奏 vs burnout。
+> 结局 Rufus, Inc. 反过来授权 Rupert 的产品救急，完成点睛：官僚制造失败，敏捷制造市场真正要的东西。
 
 ## 项目启动 · 2001 年 1 月 3 日
+
+<div style="border-left: 4px solid #cf222e; padding-left: 12px; margin: 0.8em 0;">
 
 **Rufus, Inc.**
 
@@ -18,8 +24,12 @@
 你的老板也在，他还带来了他手下所有的组长。
 会议是他老板召集的。
 
+</div>
+
+<div style="border-left: 4px solid #1a7f37; padding-left: 12px; margin: 0.8em 0;">
+
 **Rupert Industries**
-**项目：~Alpha~**
+**项目：Alpha**
 
 你叫 Robert。
 今天是 2001 年 1 月 3 日。
@@ -27,12 +37,20 @@
 你正和你的专业团队坐在一间会议室里。
 会议是部门经理召集的。
 
+</div>
+
+<div style="border-left: 4px solid #cf222e; padding-left: 12px; margin: 0.8em 0;">
+
 **Rufus, Inc.**
 
 “我们有一个新项目要开发。” 你老板的老板说。就叫他 BB。
 他头上的尖角长得那么长，都蹭到天花板了。
 你老板的尖角才刚开始长，但他热切地盼着有一天能在吸音天花板上留下百利发乳的印子。
 BB 描述了他们所发现的新市场的要点，以及他们想要开发来占领这个市场的产品。
+
+</div>
+
+<div style="border-left: 4px solid #1a7f37; padding-left: 12px; margin: 0.8em 0;">
 
 **Rupert Industries**
 
@@ -42,6 +60,10 @@ BB 描述了他们所发现的新市场的要点，以及他们想要开发来�
 
 Russ 描述了公司所发现的这个新市场机会的要点，并把负责定义应对该市场之产品的市场经理 Jay 介绍给你。
 
+</div>
+
+<div style="border-left: 4px solid #cf222e; padding-left: 12px; margin: 0.8em 0;">
+
 **Rufus, Inc.**
 
 “这个新项目必须在第四季度、十月一日之前上线运行。” BB 命令道，“没有比这更要紧的事了；所以我们要取消你们当前的项目。”
@@ -50,11 +72,19 @@ Russ 描述了公司所发现的这个新市场机会的要点，并把负责定
 几个月的工作就这么要被扔掉。
 渐渐地，一阵反对的嗡嗡声开始在会议桌周围流转。
 
+</div>
+
+<div style="border-left: 4px solid #1a7f37; padding-left: 12px; margin: 0.8em 0;">
+
 **Rupert Industries**
 
 Jay 对你说：“我们希望尽快开始定义我们的第一个产品。你和你的团队什么时候能跟我碰个面？”
 
 你回答：“我们这个项目的当前迭代这周五就做完了。在那之前我们可以给你匀出几个小时。之后，我们会从团队里抽几个人专门给你用。我们会立刻开始招人补他们的位置，再加上你团队需要的新人。”
+
+</div>
+
+<div style="border-left: 4px solid #cf222e; padding-left: 12px; margin: 0.8em 0;">
 
 **Rufus, Inc.**
 
@@ -64,11 +94,19 @@ BB 与屋里每个人目光相接时，他头上的尖角散发出邪恶的绿�
 
 沉默恢复之后，BB 说：“我们必须马上开始。你做分析需要多久？”
 
+</div>
+
+<div style="border-left: 4px solid #1a7f37; padding-left: 12px; margin: 0.8em 0;">
+
 **Rupert Industries**
 
 “太好了。” Russ 说，“不过我要你明白，我们在今年七月有个贸易展，届时必须有点东西可展。如果我们拿不出什么像样的东西去那里，机会就丢了。”
 
 “我明白。” 你回答，“我目前还不知道你心里想的是什么，但我确信到七月我们能做出点东西来。只是我现在没法告诉你那个东西具体是什么。不管怎样，你和 Jay 将完全掌控我们开发人员做什么，所以你可以放心，到七月你们会有一批在那段时间内所能完成的最重要的事情，可以拿去展示。”
+
+</div>
+
+<div style="border-left: 4px solid #cf222e; padding-left: 12px; margin: 0.8em 0;">
 
 **Rufus, Inc.**
 
@@ -87,12 +125,20 @@ BB 与屋里每个人目光相接时，他头上的尖角散发出邪恶的绿�
 你老板明显地在鼓足勇气，憋出这么一句：“我们会想办法的，先生！”
 他的尖角长长了 3 毫米，而你的头痛多了两片泰诺。
 
+</div>
+
+<div style="border-left: 4px solid #1a7f37; padding-left: 12px; margin: 0.8em 0;">
+
 **Rupert Industries**
 
 Russ 满意地点了点头。
 他知道这一套是怎么运转的。
 你的团队一直让他知情，一直让他来掌舵开发。
 他有十足的信心：你的团队会先做最重要的事情，并产出高质量的产品。
+
+</div>
+
+<div style="border-left: 4px solid #cf222e; padding-left: 12px; margin: 0.8em 0;">
 
 **Rufus, Inc.**
 
@@ -115,9 +161,17 @@ BB 继续说：“那么，分析四月一日完成，设计七月一日完成�
 
 “别提泰诺了，” 你一边走回自己的工位一边想，“我需要威士忌。”
 
+</div>
+
+<div style="border-left: 4px solid #1a7f37; padding-left: 12px; margin: 0.8em 0;">
+
 **Rupert Industries**
 
+</div>
+
 ---
+
+<div style="border-left: 4px solid #cf222e; padding-left: 12px; margin: 0.8em 0;">
 
 **Rufus, Inc.**
 
@@ -126,9 +180,17 @@ BB 继续说：“那么，分析四月一日完成，设计七月一日完成�
 
 “哦，” 你老板继续说，“我差点忘了。” 他递给你一份 30 页的文件。“记住，SEI 下星期要来评估。这是评估指南。你需要通读它、背下来，然后把它碎掉。它告诉你如何回答 SEI 审计员问你的任何问题。它还告诉你哪些部分的大楼可以带他们去、哪些部分要避开。我们决心在六月之前成为 CMM 三级组织！”
 
+</div>
+
+<div style="border-left: 4px solid #1a7f37; padding-left: 12px; margin: 0.8em 0;">
+
 **Rupert Industries**
 
+</div>
+
 ---
+
+<div style="border-left: 4px solid #cf222e; padding-left: 12px; margin: 0.8em 0;">
 
 **Rufus, Inc.**
 
@@ -143,6 +205,10 @@ BB 继续说：“那么，分析四月一日完成，设计七月一日完成�
 对于某些用例应当用 `<<extends>>` 还是 `<<includes>>` 关系连接，意见不一。
 竞争性的模型被造出来，但没人知道如何评价它们。
 争论持续着，实际上让进展瘫痪了。
+
+</div>
+
+<div style="border-left: 4px solid #1a7f37; padding-left: 12px; margin: 0.8em 0;">
 
 **Rupert Industries**
 
@@ -159,6 +225,10 @@ Jay 的一些想法还不成熟。
 他喜欢其中一些。
 你们继续讨论。
 
+</div>
+
+<div style="border-left: 4px solid #cf222e; padding-left: 12px; margin: 0.8em 0;">
+
 **Rufus, Inc.**
 
 一周后，有人在 iceberg.com 网站上找到一份建议：彻底弃用 `<<extends>>` 和 `<<includes>>`，代之以 `<<precedes>>` 和 `<<uses>>`。
@@ -170,6 +240,10 @@ Jay 的一些想法还不成熟。
 越来越多的用例会议是由情绪而非理性驱动的。
 要不是因为你们没有需求，你们大概会对自己进展之匮乏感到相当不安。
 
+</div>
+
+<div style="border-left: 4px solid #1a7f37; padding-left: 12px; margin: 0.8em 0;">
+
 **Rupert Industries**
 
 讨论过程中，每涉及一个新话题，Jay 就写下用户故事卡。
@@ -179,6 +253,10 @@ Jay 的一些想法还不成熟。
 卡片是强有力的记忆装置，你可以用它们来表示那些几乎还没成形复杂想法。
 
 会议结束时你说：“好，我大概明白你想要什么了。我要去跟团队谈谈。我想他们会想用各种数据库结构和呈现格式做一些实验。下次我们见面就作为团队一起，开始识别这个系统最重要的特性。”
+
+</div>
+
+<div style="border-left: 4px solid #cf222e; padding-left: 12px; margin: 0.8em 0;">
 
 **Rufus, Inc.**
 
@@ -204,6 +282,10 @@ Jay 的一些想法还不成熟。
 于是，为了满足这条要求，你们试着让市场部评审你们的用例文档。
 也许他们知道三级用例是什么。
 
+</div>
+
+<div style="border-left: 4px solid #1a7f37; padding-left: 12px; margin: 0.8em 0;">
+
 **Rupert Industries**
 
 一周后，你的新生团队与 Jay 见面。
@@ -228,6 +310,10 @@ Jay 写卡片，但开发人员按需要在上面做笔记。
 同样清楚的是，最重要的那些故事已经谈过了，它们代表着几个月的工作量。
 Jay 带着卡片结束会议，并承诺第二天早上给出第一个发布的提案。
 
+</div>
+
+<div style="border-left: 4px solid #cf222e; padding-left: 12px; margin: 0.8em 0;">
+
 **Rufus, Inc.**
 
 不幸的是，市场人员忙于销售支持，没空见你们。
@@ -243,13 +329,25 @@ Jay 带着卡片结束会议，并承诺第二天早上给出第一个发布的�
 
 三月二十七日，距分析应当完成还有一周，你们产出了一片文档与图的海洋，但你们对问题的清晰分析，并不比一月三日时更接近。
 
+</div>
+
+<div style="border-left: 4px solid #1a7f37; padding-left: 12px; margin: 0.8em 0;">
+
 **Rupert Industries**
 
+</div>
+
 ---
+
+<div style="border-left: 4px solid #cf222e; padding-left: 12px; margin: 0.8em 0;">
 
 **Rufus, Inc.**
 
 然后，奇迹发生了。
+
+</div>
+
+<div style="border-left: 4px solid #1a7f37; padding-left: 12px; margin: 0.8em 0;">
 
 **Rupert Industries**
 
@@ -283,6 +381,10 @@ Jay 从眼镜上方看着你，仿佛在说：“这儿到底谁说了算？” 
 很快，白板上就写满了任务——这些任务一旦完成，就能实现本迭代的五个故事。
 你以这句话开始认领流程：“好，我们来认领这些任务。”
 
+</div>
+
+<div style="border-left: 4px solid #cf222e; padding-left: 12px; margin: 0.8em 0;">
+
 **Rufus, Inc.**
 
 星期六，四月一日，你在家里查邮件。
@@ -302,6 +404,10 @@ Jay 从眼镜上方看着你，仿佛在说：“这儿到底谁说了算？” 
 但他打断你：“分析可以永远做下去，它必须在某个时刻被停止。既然这本来就是预定停止的日期，那它现在就已经停止了。星期一，我要你把所有现有的分析材料收集起来，放进一个公共文件夹。把那个文件夹发布给 Percival，好让他在星期一下午之前把它登记进 CM 系统。然后赶紧忙起来，开始设计。”
 
 挂上电话时，你开始考虑在办公桌最下面那个抽屉里备一瓶威士忌的好处。
+
+</div>
+
+<div style="border-left: 4px solid #1a7f37; padding-left: 12px; margin: 0.8em 0;">
 
 **Rupert Industries**
 
@@ -342,6 +448,10 @@ Elmo 一脸困惑。
 
 “那么……” Jay 继续说，“我想我们也可以去掉……”
 
+</div>
+
+<div style="border-left: 4px solid #cf222e; padding-left: 12px; margin: 0.8em 0;">
+
 **Rufus, Inc.**
 
 他们办了一场聚会，庆祝分析阶段按时完成。
@@ -351,6 +461,10 @@ BB 发表了一场令人翻肠倒肚的、关于授权的演讲。
 三级现在看来稳了，将于六月授予。
 
 （有小道消息说，BB 及以上级别的经理们，一旦 SEI 授予三级，将获得可观的奖金。）
+
+</div>
+
+<div style="border-left: 4px solid #1a7f37; padding-left: 12px; margin: 0.8em 0;">
 
 **Rupert Industries**
 
@@ -376,6 +490,10 @@ Jay 叹了口气。
 而团队需要在迭代结束之前很久就拿到这些测试，因为它们肯定会指出 Jay 与开发人员对系统行为设想之间的差异。
 
 “我今天就给你们一些示例测试脚本。” Jay 承诺，“之后我每天往里加。迭代中期你们会拿到整套。”
+
+</div>
+
+<div style="border-left: 4px solid #cf222e; padding-left: 12px; margin: 0.8em 0;">
 
 **Rufus, Inc.**
 
@@ -413,9 +531,17 @@ Dandelion 让画这些图变得非常困难。
 一名开发人员拒绝以任何形式使用 VISITOR，声称它不是一种正当的面向对象构造。
 另一名拒绝使用多重继承，因为那是魔鬼的产物。
 
+</div>
+
+<div style="border-left: 4px solid #1a7f37; padding-left: 12px; margin: 0.8em 0;">
+
 **Rupert Industries**
 
+</div>
+
 ---
+
+<div style="border-left: 4px solid #cf222e; padding-left: 12px; margin: 0.8em 0;">
 
 **Rufus, Inc.**
 
@@ -436,6 +562,10 @@ Dandelion 让画这些图变得非常困难。
 然而，需求的革命并没有让它们停止翻腾。
 事实上，需求文档的狂野振荡在频率和幅度上只是有增无减。
 你在其中艰难跋涉。
+
+</div>
+
+<div style="border-left: 4px solid #1a7f37; padding-left: 12px; margin: 0.8em 0;">
 
 **Rupert Industries**
 
@@ -502,6 +632,10 @@ Elmo 叹了口气。
 Jay 说到做到，为团队提供源源不断的验收测试脚本。
 团队仔细阅读这些脚本，从而对 Jay 期望系统做什么有了好得多的理解。
 
+</div>
+
+<div style="border-left: 4px solid #cf222e; padding-left: 12px; margin: 0.8em 0;">
+
 **Rufus, Inc.**
 
 六月十五日，Dandelion 数据库损坏了。
@@ -512,6 +646,10 @@ Jay 说到做到，为团队提供源源不断的验收测试脚本。
 
 打给 Dandelion 技术支持线的电话连续几天无人应答。
 最后你收到 Dandelion 一封简短的电子邮件，告知你这是一个已知问题，解决办法是购买新版本（他们承诺下个季度某个时候就绪），然后手工重新录入所有图纸。
+
+</div>
+
+<div style="border-left: 4px solid #1a7f37; padding-left: 12px; margin: 0.8em 0;">
 
 **Rupert Industries**
 
@@ -538,15 +676,27 @@ Jay 用怀疑的眼光看你。
 这已经不是第一次了，你对自己说：“从来没人向我保证过项目管理是件容易事。”
 你很确定这也不会是最后一次。
 
+</div>
+
+<div style="border-left: 4px solid #cf222e; padding-left: 12px; margin: 0.8em 0;">
+
 **Rufus, Inc.**
 
 然后，在七月一日，又一个奇迹发生了！你的设计做完了！
 
 你没有去找老板抱怨，而是往办公桌中间那个抽屉里备了些伏特加。
 
+</div>
+
+<div style="border-left: 4px solid #1a7f37; padding-left: 12px; margin: 0.8em 0;">
+
 **Rupert Industries**
 
+</div>
+
 ---
+
+<div style="border-left: 4px solid #cf222e; padding-left: 12px; margin: 0.8em 0;">
 
 **Rufus, Inc.**
 
@@ -594,6 +744,10 @@ Dandelion 生成的代码真是丑得可怕。
 你决定静脉注射纯乙醇是唯一的解法。
 你做了相应的安排。
 
+</div>
+
+<div style="border-left: 4px solid #1a7f37; padding-left: 12px; margin: 0.8em 0;">
+
 **Rupert Industries**
 
 **迭代余波 · 实际情况比预想的稍好一些**
@@ -605,6 +759,10 @@ Russ 对进展并不满意，但也不沮丧。
 他只是说：“这相当不错。但记住，我们必须在七月的贸易展上演示这个系统，而按这个速度，看起来你们不会有太多可展示的。”
 
 Jay 的态度随着迭代的完成已大为改善，他回应 Russ 说：“Russ，这个团队工作努力、干得好。到七月时，我确信我们会有些像样的东西可以演示。不会是什么都完整，其中一部分可能只是障眼法，但我们会有东西。”
+
+</div>
+
+<div style="border-left: 4px solid #cf222e; padding-left: 12px; margin: 0.8em 0;">
 
 **Rufus, Inc.**
 
@@ -635,6 +793,10 @@ Jay 的态度随着迭代的完成已大为改善，他回应 Russ 说：“Russ
 
 他离开会议室时，有人听到他嘟囔：“授权——呸！”
 
+</div>
+
+<div style="border-left: 4px solid #1a7f37; padding-left: 12px; margin: 0.8em 0;">
+
 **Rupert Industries**
 
 最后一个迭代虽然痛苦，却校准了你的速度数字。
@@ -650,6 +812,10 @@ Jay、你和团队都确切知道可以从彼此那里期待什么。
 Jay 和 Russ 经常审视这个不断成长的系统，对现有功能提出建议或改动。
 但各方都认识到这些改动需要时间、必须排期。
 于是这些改动没有让任何人的预期落空。
+
+</div>
+
+<div style="border-left: 4px solid #cf222e; padding-left: 12px; margin: 0.8em 0;">
 
 **Rufus, Inc.**
 
@@ -679,6 +845,10 @@ Jay 和 Russ 经常审视这个不断成长的系统，对现有功能提出建�
 四月，BB 决定用钱摆脱问题：授权使用 Rupert Industries 生产的产品，并重新分发它。
 客户被安抚了，市场部的人得意洋洋，而你被解雇了。
 
+</div>
+
+<div style="border-left: 4px solid #1a7f37; padding-left: 12px; margin: 0.8em 0;">
+
 **Rupert Industries**
 
 三月，有一次向董事会的重大系统演示。
@@ -699,3 +869,5 @@ Jay 和 Russ 经常审视这个不断成长的系统，对现有功能提出建�
 在一次死亡行军式的项目之后，他们取消了那套系统的开发，正在谈判授权你的技术用于他们的环境。
 
 确实，情况在好转！
+
+</div>
