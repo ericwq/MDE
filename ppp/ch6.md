@@ -1,5 +1,5 @@
 # 6 编程片段
-<!-- markdownlint-disable MD033 -->
+<!-- markdownlint-disable MD033 MD013 -->
 <center><img src="imgs/fig-ch6-0.png" width="40%" alt=""/></center><br/>
 
 > 设计和编程是人类的活动；忘记这一点，一切尽失。
@@ -504,7 +504,9 @@ RSK：哎呀。
 它接受投球，并且它知道如何为每格计分。
 你觉得一个 `Scorer` 对象怎么样？
 
+<div style="display: block; text-align: left; font-size: 0.9em; color: #888; border-left: 3px solid #e5e5e5; padding-left: 10px; margin: 0.6em 0;">
 ¹ 参见 [第 95 页](./ch8.md) 的 “SRP：单一职责原则”。
+</div>
 
 RCM：（做了一个粗鲁的摇摆手势）我不知道这些函数现在应该住在哪里；
 现在我感兴趣的是让计分功能工作起来。
@@ -773,7 +775,9 @@ RSK：我认为算法很简单。
 
 RCM：（胡乱地加一减一直到它工作）²
 
+<div style="display: block; text-align: left; font-size: 0.9em; color: #888; border-left: 3px solid #e5e5e5; padding-left: 10px; margin: 0.6em 0;">
 ² Dave Thomas 和 Andy Hunt 称此为 “巧合编程 (programming by coincidence)”。
+</div>
 
 ```java
 public int getCurrentFrame()
@@ -2273,7 +2277,9 @@ RSK：不客气，很有趣。
 在这里，程序根本不需要太多面向对象设计。
 `Scorer` 类实际上是唯一对 OO 的让步，即使那也只是简单的划分，而非真正的面向对象设计。
 
+<div style="display: block; text-align: left; font-size: 0.9em; color: #888; border-left: 3px solid #e5e5e5; padding-left: 10px; margin: 0.6em 0;">
 ³ <http://www.objectmentor.com>
+</div>
 
 其他人认为确实应该有一个 `Frame` 类。
 有一个人甚至创建了一个包含 `Frame` 类的程序版本。
