@@ -1,5 +1,7 @@
 # 3 规划
 
+<!-- markdownlint-disable MD033 MD013 -->
+
 <center><img src="imgs/fig-ch3-0.png" width="40%" alt=""/></center><br/>
 
 > 当你能衡量你所谈论的东西，并能用数字加以表达时，你就对它有所了解；但当你无法衡量它，无法用数字表达它时，你的知识就是贫乏且不令人满意的。”
@@ -9,12 +11,14 @@
 它与其他几种敏捷方法（如 SCRUM、³ Crystal、⁴ 功能驱动开发⁵ 和自适应软件开发（ADP）⁶）中的规划方式类似。
 然而，这些过程中没有一个像 XP 那样详细和严谨地阐述它。
 
-¹ [Beck99]，[Newkirk2001]。<br/>
+<div style="display: block; text-align: left; font-size: 0.9em; color: #888; border-left: 3px solid #e5e5e5; padding-left: 10px; margin: 0.6em 0;">
+¹ <a href="#ref-1">[Beck99]</a>，<a href="#ref-2">[Newkirk2001]</a>。<br/>
 ² www.AgileAlliance.org<br/>
 ³ www.controlchaos.com<br/>
 ⁴ crystalmethodologies.org<br/>
 ⁵ 《Java Modeling In Color With UML: Enterprise Components and Process》，Peter Coad、Eric Lefebvre 和 Jeff De Luca 著，Prentice Hall，1999 年。<br/>
-⁶ [Highsmith2000]。<br/>
+⁶ <a href="#ref-3">[Highsmith2000]</a>。
+</div>
 
 ## 初始探索
 
@@ -132,7 +136,9 @@ GUI 人员如果愿意，也可以认领数据库任务。
 如果这仍不足以腾出空间来分配所有任务，那么开发人员会要求客户从该迭代中移除任务或故事。
 如果所有任务都已被认领，而开发人员在预算中仍有空间承接更多工作，则他们会向客户索要更多故事。
 
+<div style="display: block; text-align: left; font-size: 0.9em; color: #888; border-left: 3px solid #e5e5e5; padding-left: 10px; margin: 0.6em 0;">
 ⁷ 许多开发人员发现使用 "完美编程小时" 作为任务点数很有帮助。
+</div>
 
 ### 中途检查点
 
@@ -183,6 +189,6 @@ GUI 人员如果愿意，也可以认领数据库任务。
 
 ## 参考文献
 
-1. Beck, Kent. *Extreme Programming Explained: Embrace Change*. Reading, MA: Addison–Wesley, 1999.
-2. Newkirk, James, and Robert C. Martin. *Extreme Programming in Practice*. Upper Saddle River, NJ: Addison–Wesley, 2001.
-3. Highsmith, James A. *Adaptive Software Development: A Collaborative Approach to Managing Complex Systems*. New York: Dorset House, 2000.
+1. <a id="ref-1"></a>Beck, Kent. *Extreme Programming Explained: Embrace Change*. Reading, MA: Addison–Wesley, 1999.
+2. <a id="ref-2"></a>Newkirk, James, and Robert C. Martin. *Extreme Programming in Practice*. Upper Saddle River, NJ: Addison–Wesley, 2001.
+3. <a id="ref-3"></a>Highsmith, James A. *Adaptive Software Development: A Collaborative Approach to Managing Complex Systems*. New York: Dorset House, 2000.
