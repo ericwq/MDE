@@ -1,5 +1,5 @@
 # 8 SRP：单一职责原则
-<!-- markdownlint-disable MD033 -->
+<!-- markdownlint-disable MD033 MD013 -->
 <center><img src="imgs/fig-ch8-0.png" width="40%" alt=""/></center><br/>
 
 > 唯有佛陀本人，才须承担泄露玄秘之学的秘密之责……
@@ -11,8 +11,10 @@
 他们将内聚性定义为模块元素的功能相关性。
 在本章中，我们将稍微转变这一含义，将内聚性与导致模块或类发生变化的驱动力联系起来。
 
-¹ [DeMarco79]，第310页。<br/>
-² [Page-Jones88]，第6章，第82页。
+<div style="display: block; text-align: left; font-size: 0.9em; color: #888; border-left: 3px solid #e5e5e5; padding-left: 10px; margin: 0.6em 0;">
+¹ <a href="#ref-1">[DeMarco79]</a>，第310页。<br/>
+² <a href="#ref-2">[Page-Jones88]</a>，第6章，第82页。
+</div>
 
 ## SRP：单一职责原则
 
@@ -148,5 +150,5 @@ Fig 8-4 展示了一个常见的 SRP 违规。
 
 ## 参考文献
 <!-- markdownlint-disable MD013 -->
-1. DeMarco, Tom. *Structured Analysis and System Specification*. Yourdon Press Computing Series. Englewood Cliff, NJ: 1979.
-2. Page-Jones, Meilir. *The Practical Guide to Structured Systems Design*, 2d ed. Englewood Cliff, NJ: Yourdon Press Computing Series, 1988.
+1. <a id="ref-1"></a>DeMarco, Tom. *Structured Analysis and System Specification*. Yourdon Press Computing Series. Englewood Cliff, NJ: 1979.
+2. <a id="ref-2"></a>Page-Jones, Meilir. *The Practical Guide to Structured Systems Design*, 2d ed. Englewood Cliff, NJ: Yourdon Press Computing Series, 1988.
