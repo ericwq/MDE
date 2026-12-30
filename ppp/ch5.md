@@ -1,5 +1,5 @@
 # 5 重构
-<!-- markdownlint-disable MD033 -->
+<!-- markdownlint-disable MD033 MD013 -->
 <center><img src="imgs/fig-ch5-0.png" width="40%" alt=""/></center><br/>
 
 > 在富足的世界里，唯一变得稀缺的因素是人类的注意力。
@@ -24,7 +24,9 @@
 不熟悉该模块的开发人员应该能够阅读和理解它，而无需过度的脑力劳动。
 一个不沟通的模块是坏的，需要修复。
 
-¹ [Fowler99]，第 xvi 页。
+<div style="display: block; text-align: left; font-size: 0.9em; color: #888; border-left: 3px solid #e5e5e5; padding-left: 10px; margin: 0.6em 0;">
+¹ <a href="#ref-1">[Fowler99]</a>，第 xvi 页。
+</div>
 
 ## 生成质数：一个简单的重构示例 ²
 
@@ -32,8 +34,10 @@
 这个程序生成质数。
 它是一个大的函数，有许多单字母变量和注释来帮助我们阅读它。
 
+<div style="display: block; text-align: left; font-size: 0.9em; color: #888; border-left: 3px solid #e5e5e5; padding-left: 10px; margin: 0.6em 0;">
 ² 我最初在 XP Immersion I 上使用 Jim Newkirk 编写的测试编写了这个程序。
 Kent Beck 和 Jim Newkirk 在学生面前重构了它。
+</div>
 我在这里试图重现那个重构。
 
 Listing 5-1 GeneratePrimes.java 版本1
@@ -433,9 +437,11 @@ private static int numberOfUncrossedIntegers()
 所以我重写了注释，更好地解释平方根背后的原理，并适当地重命名了所有变量。³
 所有测试仍然通过。
 
+<div style="display: block; text-align: left; font-size: 0.9em; color: #888; border-left: 3px solid #e5e5e5; padding-left: 10px; margin: 0.6em 0;">
 ³ 当 Kent Beck 和 Jim Newkirk 重构这个程序时，他们完全去掉了平方根。
 Kent 的理由是平方根难以理解，而且如果你一直迭代到数组大小，也没有测试会失败。
 我无法让自己放弃这种效率。
+</div>
 我想这显示了我的汇编语言根源。
 
 那个 `+1` 到底在那里干什么？
@@ -638,4 +644,4 @@ public class TestGeneratePrimes extends TestCase
 ## 参考文献
 
 <!-- markdownlint-disable MD013 -->
-1. Fowler, Martin. *Refactoring: Improving the Design of Existing Code*. Reading, MA: Addison–Wesley, 1999.
+1. <a id="ref-1"></a>Fowler, Martin. *Refactoring: Improving the Design of Existing Code*. Reading, MA: Addison–Wesley, 1999.
