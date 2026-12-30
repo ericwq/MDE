@@ -1,5 +1,5 @@
 # 9 OCP：开闭原则
-<!-- markdownlint-disable MD033 -->
+<!-- markdownlint-disable MD033 MD013 -->
 <center><img src="imgs/fig-ch9-0.png" width="40%" alt=""/></center><br/>
 
 > *荷兰门*——（名词）一种在水平方向上一分为二的门，因此任一部分都可以打开或关闭。
@@ -9,8 +9,10 @@
 我们如何创建在面对变化时稳定且比第一版更持久的系统？
 Bertrand Meyer 早在 1988 年就为我们提供了指导，当时他创造了现在著名的 *开闭原则* 。²
 
-¹ [Jacobson92]，第21页。<br/>
-² [Meyer97]，第57页。
+<div style="display: block; text-align: left; font-size: 0.9em; color: #888; border-left: 3px solid #e5e5e5; padding-left: 10px; margin: 0.6em 0;">
+¹ <a href="#ref-1">[Jacobson92]</a>，第21页。<br/>
+² <a href="#ref-2">[Meyer97]</a>，第57页。
+</div>
 
 ## OCP：开闭原则
 
@@ -48,7 +50,9 @@ OCP 建议我们重构系统，以便将来那种类型的更改不会导致更�
 在 C++、Java 或任何其他面向对象编程语言（OOPL）³ 中，有可能创建既固定又能代表无限组可能行为的抽象。
 这些抽象是抽象基类，而无限组可能的行为则由所有可能的派生类来表示。
 
+<div style="display: block; text-align: left; font-size: 0.9em; color: #888; border-left: 3px solid #e5e5e5; padding-left: 10px; margin: 0.6em 0;">
 ³ 面向对象编程语言。
+</div>
 
 一个模块可以操作一个抽象。
 这样的模块可以对修改关闭，因为它依赖于一个固定的抽象。
@@ -196,7 +200,9 @@ void DrawAllShapes(ShapePointer list[], int n)
 由于所有不同的形状都依赖于这个枚举的声明，我们将不得不重新编译它们。⁴
 而且我们也必须重新编译所有依赖于 `Shape` 的模块。
 
+<div style="display: block; text-align: left; font-size: 0.9em; color: #888; border-left: 3px solid #e5e5e5; padding-left: 10px; margin: 0.6em 0;">
 ⁴ 对枚举的更改可能导致用于保存该枚举的变量的大小发生变化。
+</div>
 因此，如果你决定你并不真的需要重新编译其他形状声明，必须格外小心。
 
 因此，我们不仅必须更改所有 `switch/case` 语句或 `if/else` 链的源代码，
@@ -269,7 +275,9 @@ void DrawAllShapes(vector<Shape*>& list)
 实际创建 `Shape` 新派生类实例的模块必须被修改。
 通常，这要么由 `main` 完成，在 `main` 调用的某个函数中完成，要么在 `main` 创建的某个对象的方法中完成。⁵
 
+<div style="display: block; text-align: left; font-size: 0.9em; color: #888; border-left: 3px solid #e5e5e5; padding-left: 10px; margin: 0.6em 0;">
 ⁵ 这样的对象被称为工厂，我们将在 [第 21 章](./ch21.md) 第 269 页更多地讨论它们。
+</div>
 
 最后，这个解决方案不是 *不可移动的* 。
 `DrawAllShapes` 可以被任何应用程序复用，而不需要带上 `Square` 或 `Circle`。
@@ -456,7 +464,9 @@ bool Circle::Precedes(const Shape& s) const
 没有办法使它们对新派生类 `Shape` 封闭。
 每次创建一个新的 `Shape` 派生类时，所有 `Precedes()` 函数都将需要被更改。⁶
 
+<div style="display: block; text-align: left; font-size: 0.9em; color: #888; border-left: 3px solid #e5e5e5; padding-left: 10px; margin: 0.6em 0;">
 ⁶ 使用 [第 29 章](./ch29.md) 中描述的 *ACYCLIC VISITOR* 模式可以解决这个问题。
+</div>
 现在展示那个解决方案有点早了。
 我会在 [第 29 章](./ch29.md) 结束时提醒你回到这里。
 
@@ -545,5 +555,5 @@ bool Shape::Precedes(const Shape& s) const
 
 ## 参考文献
 <!-- markdownlint-disable MD013 -->
-1. Jacobson, Ivar, et al. *Object-Oriented Software Engineering*. Reading, MA: Addison–Wesley, 1992.
-2. Meyer, Bertrand. *Object-Oriented Software Construction*, 2d ed. Upper Saddle River, NJ: Prentice Hall, 1997.
+1. <a id="ref-1"></a>Jacobson, Ivar, et al. *Object-Oriented Software Engineering*. Reading, MA: Addison–Wesley, 1992.
+2. <a id="ref-2"></a>Meyer, Bertrand. *Object-Oriented Software Construction*, 2d ed. Upper Saddle River, NJ: Prentice Hall, 1997.
