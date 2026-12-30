@@ -1,5 +1,5 @@
 # 7 什么是敏捷设计？
-<!-- markdownlint-disable MD033 -->
+<!-- markdownlint-disable MD033 MD013 -->
 <center><img src="imgs/fig-ch7-0.png" width="40%" alt=""/></center><br/>
 
 > “在回顾了我所理解的软件开发生命周期后，我得出的结论是，唯一似乎真正满足工程设计标准的软件文档是源代码清单。”
@@ -10,7 +10,9 @@
 表示源代码的图表是设计的辅助，而不是设计本身。
 事实证明，Jack 的这篇文章预示了敏捷开发的到来。
 
-¹ [Reeves92] 这是一篇伟大的论文。我强烈建议你阅读它。我已将其收录在本书的[附录 D](appendix-d.md) 中。
+<div style="display: block; text-align: left; font-size: 0.9em; color: #888; border-left: 3px solid #e5e5e5; padding-left: 10px; margin: 0.6em 0;">
+¹ <a href="#ref-1">[Reeves92]</a> 这是一篇伟大的论文。我强烈建议你阅读它。我已将其收录在本书的<a href="appendix-d.md">[附录 D]</a>中。
+</div>
 
 在接下来的页面中，我们将经常谈论 “设计”。
 你不应该将其理解为独立于代码的一组 UML 图。
@@ -174,10 +176,10 @@ Lilly 是第一个对 arvadent 进行 fravle 操作的人，
 
 **初始设计**。
 在过程评审会议开始之前，你有一点时间，所以你决定为这个程序规划一个设计。
-使用结构化设计，你得到了 Fig 7-1 中的结构图。
+使用结构化设计，你得到了 [Fig 7-1](#example-ch7-1) 中的结构图。
 
 <a id="example-ch7-1"></a><br/>
-<img src="imgs/fig-ch7-1.png" width="60%" alt="Fig 7-1 复制程序结构图"/><br/>
+<img src="imgs/fig-ch7-1.png" width="50%" alt="Fig 7-1 复制程序结构图"/><br/>
 *Fig 7-1 复制程序结构图*
 
 应用程序中有三个模块或子程序。
@@ -333,8 +335,10 @@ void Copy()
 当老板要求敏捷开发人员使程序从纸带读取器读取时，他们会通过改变设计使其能够抵抗那种变化来回应。
 结果可能类似于 Listing 7-4 。
 
+<div style="display: block; text-align: left; font-size: 0.9em; color: #888; border-left: 3px solid #e5e5e5; padding-left: 10px; margin: 0.6em 0;">
 ² 实际上，测试驱动开发的实践很可能会迫使设计足够灵活，以在不需要更改的情况下承受老板的需求。
 然而，在这个例子中，我们将忽略这一点。
+</div>
 
 Listing 7-4 Copy 的敏捷版（版本 2）
 
@@ -387,7 +391,7 @@ void Copy(Reader& reader = GdefaultReader)
 这与面向对象设计的基本原则之一有关。
 
 `Copy` 程序的初始设计是不灵活的，因为它的依赖方向。
-再看 Fig 7-1 。
+再看 [Fig 7-1](#example-ch7-1) 。
 注意 `Copy` 模块直接依赖于 `KeyboardReader` 和 `PrinterWriter`。
 `Copy` 模块在这个应用程序中是一个高层模块。
 它设定了应用程序的策略。
@@ -399,8 +403,10 @@ void Copy(Reader& reader = GdefaultReader)
 这样 `Copy` 将不再依赖于输入设备。
 然后他们使用 STRATEGY ⁴ 模式来创建所需的依赖倒置。
 
+<div style="display: block; text-align: left; font-size: 0.9em; color: #888; border-left: 3px solid #e5e5e5; padding-left: 10px; margin: 0.6em 0;">
 ³ 参见第 11 章中的依赖倒置原则（DIP）。<br/>
 ⁴ 我们将在第 14 章中了解 STRATEGY 模式。
+</div>
 
 所以，简而言之，敏捷开发人员知道该做什么，因为
 
@@ -441,4 +447,4 @@ void Copy(Reader& reader = GdefaultReader)
 
 ## 参考文献
 <!-- markdownlint-disable MD013 -->
-1. Reeves, Jack. *What Is Software Design?* C++ Journal, Vol. 2, No. 2. 1992. Available at <http://www.bleading-edge.com/Publications/C++Journal/Cpjour2.htm>.
+1. <a id="ref-1"></a>Reeves, Jack. *What Is Software Design?* C++ Journal, Vol. 2, No. 2. 1992. Available at <http://www.bleading-edge.com/Publications/C++Journal/Cpjour2.htm>.
