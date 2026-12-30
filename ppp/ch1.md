@@ -1,5 +1,5 @@
 # 1 敏捷实践
-<!-- markdownlint-disable MD033 -->
+<!-- markdownlint-disable MD033 MD013 -->
 <center><img src="imgs/fig-ch1-0.png" width="30%" alt=""/></center><br/>
 
 > 教堂尖顶上的风向标，虽然是铁制的，但如果它不懂得向每一阵风转动的崇高艺术，很快就会被暴风折断。
@@ -36,7 +36,9 @@
 在接下来的几个月中，他们努力创建了一份价值观声明。
 结果就是《敏捷联盟宣言》。
 
+<div style="display: block; text-align: left; font-size: 0.9em; color: #888; border-left: 3px solid #e5e5e5; padding-left: 10px; margin: 0.6em 0;">
 ¹ agilealliance.org
+</div>
 
 ### 敏捷联盟宣言
 
@@ -132,7 +134,9 @@ Dave Thomas
 在大多数情况下，它指定的条款在项目完成之前很久就变得毫无意义了。²
 最好的合同是那些管理开发团队和客户将如何一起工作的合同。
 
+<div style="display: block; text-align: left; font-size: 0.9em; color: #888; border-left: 3px solid #e5e5e5; padding-left: 10px; margin: 0.6em 0;">
 ² 有时甚至在合同签署之前很久！
+</div>
 
 作为一个成功合同的例子，看看我在 1994 年为一个大项目谈判的一份为期多年、五十万行代码的项目。
 我们开发团队获得相对较低的月薪。
@@ -203,7 +207,9 @@ Dave Thomas
   如果客户认为这些系统功能足够，他们可以选择将这些系统投入生产。
   或者他们可以选择只审查现有功能，并报告他们希望进行的更改。
 
+<div style="display: block; text-align: left; font-size: 0.9em; color: #888; border-left: 3px solid #e5e5e5; padding-left: 10px; margin: 0.6em 0;">
 ³ 有效的产品开发实践：互联网公司如何构建软件，《MIT 斯隆管理评论》，2001 年冬季，重印号 4226 。
+</div>
 
 - *欢迎需求变更，即使在开发后期。敏捷过程利用变更来为客户创造竞争优势。*
 
@@ -305,14 +311,16 @@ Dave Thomas
 自适应软件开发 (ADP)，⁷ 以及最重要的 极限编程 (Extreme Programming)。⁸
 
 <!-- markdownlint-disable MD013 -->
+<div style="display: block; text-align: left; font-size: 0.9em; color: #888; border-left: 3px solid #e5e5e5; padding-left: 10px; margin: 0.6em 0;">
 ⁴ <www.controlchaos.com><br/>
 ⁵ crystalmethodologies.org<br/>
 ⁶ 《Java Modeling In Color With UML: Enterprise Components and Process》，Peter Coad、Eric Lefebvre,and Jeff De Luca，Prentice Hall，1999。<br/>
-⁷ [Highsmith2000]。<br/>
-⁸ [Beck1999]，[Newkirk2001]。<br/>
+⁷ <a href="#ref-3">[Highsmith2000]</a>。<br/>
+⁸ <a href="#ref-1">[Beck1999]</a>，<a href="#ref-2">[Newkirk2001]</a>。
+</div>
 
 ## 参考文献
 
-1. Beck, Kent. *Extreme Programming Explained: Embracing Change*. Reading, MA: Addison–Wesley, 1999.
-2. Newkirk, James, and Robert C. Martin. *Extreme Programming in Practice*. Upper Saddle River, NJ: Addison–Wesley, 2001.
-3. Highsmith, James A. *Adaptive Software Development: A Collaborative Approach to Managing Complex Systems*. New York, NY: Dorset House, 2000.
+1. <a id="ref-1"></a>Beck, Kent. *Extreme Programming Explained: Embracing Change*. Reading, MA: Addison–Wesley, 1999.
+2. <a id="ref-2"></a>Newkirk, James, and Robert C. Martin. *Extreme Programming in Practice*. Upper Saddle River, NJ: Addison–Wesley, 2001.
+3. <a id="ref-3"></a>Highsmith, James A. *Adaptive Software Development: A Collaborative Approach to Managing Complex Systems*. New York, NY: Dorset House, 2000.
