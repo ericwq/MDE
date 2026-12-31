@@ -74,6 +74,7 @@
 
 下面是 martinfowler.com 上，标签为：[generative AI](https://martinfowler.com/tags/generative%20AI.html) 的相关文章：
 
+- [掌握故事，把视觉外包给 AI](tools/owning-the-story.md) (2026/12/17) Sumeet Gayathri Moghe
 - [探索生成式 AI](tools/exploring-gen-ai.md) (系列文章：2023~2026) Birgitta Böckeler 等人
 - [构建可靠的智能体 AI 系统](./tools/reliable-llm-bayer.md) (2026/6/16) Sarang Sanjay Kulkarni
 - ❄ [VibeSec 的清算时刻](./tools/vibesec-reckoning.md) (2026/5/27) Gautam Koul, Lucian Moss, Neil Drew-Lopez 和 Daberechi Ruth Edeokoh
