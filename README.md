@@ -34,6 +34,7 @@
 - ❄ [设计模式：可复用面向对象软件的基础](./design-patterns/README.md) (2026/10/8~10/22)
 - [模式孵化：应用设计模式](./pattern-hatching/README.md) (2026/10/25~11/1)
 - ❄ [设计模式解析：面向对象设计的新视角](./dp-explained/README.md) (2026/12/6~12/18)
+- [多范式设计（Coplien 博士论文）](./dp-explained/cva/README.md) (2026/12/31~) ∂
 
 ### Rest API
 <!-- markdownlint-disable MD013 -->
